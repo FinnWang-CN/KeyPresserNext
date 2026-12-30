@@ -269,8 +269,8 @@
             <p class="dl-meta"><strong>macOS 12.3+ · Apple Silicon (M 系列)</strong> · ScreenCaptureKit &amp; Apple Vision OCR · 自动更新</p>
             <div class="dl-note">
               <span>首次打开若提示无法验证：</span>
-              <code>xattr -cr /Applications/KeyPresserNext.app</code>
-              <button type="button" class="copy-btn" data-copy="xattr -cr /Applications/KeyPresserNext.app">复制</button>
+              <code>xattr -cr /Applications/KeyPresserNext.app &amp;&amp; open /Applications/KeyPresserNext.app</code>
+              <button type="button" class="copy-btn" data-copy="xattr -cr /Applications/KeyPresserNext.app &amp;&amp; open /Applications/KeyPresserNext.app">复制</button>
             </div>
           </div>
         </div>
@@ -596,7 +596,7 @@ test_key({ key: "Ctrl+S" }) → ok</pre>
           </details>
           <details>
             <summary>macOS 版本支持哪些芯片？需要哪些系统权限？</summary>
-            <div class="faq-a">当前提供 <strong>macOS 12.3+ Apple Silicon（M 系列芯片）</strong>安装包。使用前需开启三项系统权限：<strong>辅助功能</strong>（macOS 27 中名称为「设备控制和数据访问」）、<strong>屏幕录制</strong>（macOS 27 中为「录屏与系统录音」）和<strong>输入监控</strong>。应用顶部横幅支持一键打开对应系统设置。若首次打开被 Gatekeeper 拦截，可在终端执行 <code>xattr -cr /Applications/KeyPresserNext.app</code> 后再启动。</div>
+            <div class="faq-a">当前提供 <strong>macOS 12.3+ Apple Silicon（M 系列芯片）</strong>安装包。使用前需开启三项系统权限：<strong>辅助功能</strong>（macOS 27 中名称为「设备控制和数据访问」）、<strong>屏幕录制</strong>（macOS 27 中为「录屏与系统录音」）和<strong>输入监控</strong>。应用顶部横幅支持一键打开对应系统设置。若首次打开被 Gatekeeper 拦截（或图标显示为灰色），可在终端执行 <code>xattr -cr /Applications/KeyPresserNext.app &amp;&amp; open /Applications/KeyPresserNext.app</code> 一步解除拦截并启动。</div>
           </details>
           <details>
             <summary>试用期多久？如何更新到新版？</summary>

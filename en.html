@@ -229,8 +229,8 @@
             <p class="dl-meta"><strong>macOS 12.3+ · Apple Silicon</strong> · ScreenCaptureKit &amp; Apple Vision OCR · Native .dmg auto-updates</p>
             <div class="dl-note">
               <span>If Gatekeeper blocks first launch:</span>
-              <code>xattr -cr /Applications/KeyPresserNext.app</code>
-              <button type="button" class="copy-btn" data-copy="xattr -cr /Applications/KeyPresserNext.app">Copy</button>
+              <code>xattr -cr /Applications/KeyPresserNext.app &amp;&amp; open /Applications/KeyPresserNext.app</code>
+              <button type="button" class="copy-btn" data-copy="xattr -cr /Applications/KeyPresserNext.app &amp;&amp; open /Applications/KeyPresserNext.app">Copy</button>
             </div>
           </div>
         </div>
@@ -556,7 +556,7 @@ test_key({ key: "Ctrl+S" }) → ok</pre>
           </details>
           <details>
             <summary>What macOS versions and permissions are required?</summary>
-            <div class="faq-a"><strong>macOS 12.3+ on Apple Silicon</strong> is currently supported. Grant <strong>Accessibility</strong> (Device Control &amp; Data Access on macOS 27), <strong>Screen Recording</strong>, and <strong>Input Monitoring</strong> using the one-click banner inside the app. If Gatekeeper flags the first launch, run <code>xattr -cr /Applications/KeyPresserNext.app</code> in Terminal.</div>
+            <div class="faq-a"><strong>macOS 12.3+ on Apple Silicon</strong> is currently supported. Grant <strong>Accessibility</strong> (Device Control &amp; Data Access on macOS 27), <strong>Screen Recording</strong>, and <strong>Input Monitoring</strong> using the one-click banner inside the app. If Gatekeeper flags the first launch (or the app icon looks grayed out), run <code>xattr -cr /Applications/KeyPresserNext.app &amp;&amp; open /Applications/KeyPresserNext.app</code> in Terminal to clear quarantine and launch it in one step.</div>
           </details>
           <details>
             <summary>How long is the trial, and how do auto-updates work?</summary>
