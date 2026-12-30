@@ -8,7 +8,7 @@ Windows 桌面自动化工具：统一按键 / 鼠标 / 识图行编辑器。
 
 ![程序截图](docs/images/ui-main.png)
 
-本仓库提供 Community 源码。GitHub 和 GitCode Release 中标注「官网版」的安装包对应官网版 1.2.7。下载入口见[独立官网](https://keypressernext.onepeak.cn/)或[原下载页](https://keypresser.onepeak.cn/keypresser-next.html)。
+本仓库提供 Community 源码。GitHub 和 GitCode Release 中标注「官网版」的安装包对应官网版 1.2.7。下载入口见[独立官网](https://keypressernext.onepeak.cn/)、[原下载页](https://keypresser.onepeak.cn/keypresser-next.html)或 [itch.io 离线买断便携版（$19.99）](https://finnwang.itch.io/keypressernext)。
 
 ## 功能
 
@@ -18,23 +18,23 @@ Windows 桌面自动化工具：统一按键 / 鼠标 / 识图行编辑器。
 - F8 录制 → 可编辑动作行；批量导入；撤销 / 重做
 - `.kpn` 配置 + 同名 `.assets/` 截图资源
 
-## Community 1.0.0 与官网版 1.2.7 对比
+## Community 1.0.0、itch.io 便携版与官网版 1.2.7 对比
 
-| | Community（本仓库） | [官网版本](https://keypresser.onepeak.cn/keypresser-next.html) |
-|---|---|---|
-| 录制 / 编辑 / 运行 / 识图（经典） | ✅ | ✅ |
-| 源码可自行修改、构建 | ✅ | — |
-| 识图匹配：抗缩放 / 特征 | — | ✅ |
-| 找文字定位（鼠标 / 按键） | — | ✅ |
-| 动作行拖动调序 | — | ✅ |
-| 32 位目标窗口绑定 / 输入 | — | ✅ |
-| DeepSeek Harness（DSH）联用 | — | ✅ |
-| MCP（Cursor / Codex / Trae 等 Agent） | — | ✅ |
-| 兼容 16 位色程序 | — | ✅ |
-| 界面语言 | 简体中文 | 简体中文、英文；设置中切换，下次启动生效 |
-| Windows 安装包 | 可用仓库脚本自行构建中文安装包 | GitHub、GitCode 提供中英文安装包 |
-| 自动更新（含 OCR 组件） | — | ✅ |
-| 在线账号与官方支持 | — | ✅ |
+| | Community（本仓库） | [itch.io 便携买断版](https://finnwang.itch.io/keypressernext) | [官网版本](https://keypresser.onepeak.cn/keypresser-next.html) |
+| --- | --- | --- | --- |
+| 录制 / 编辑 / 运行 / 识图（经典） | ✅ | ✅ | ✅ |
+| 源码可自行修改、构建 | ✅ | — | — |
+| 识图匹配：抗缩放 / 特征 | — | — | ✅ |
+| 找文字定位（鼠标 / 按键） | — | — | ✅ |
+| 动作行拖动调序 | — | ✅ | ✅ |
+| 32 位目标窗口绑定 / 输入 | — | 无注入标准键鼠与 WGC / DXGI / GDI | ✅ |
+| DeepSeek Harness（DSH）联用 | — | ✅（含 DSH 0.2.1+ / 0.2.2 插件） | ✅ |
+| MCP（Cursor / Codex / Trae 等 Agent） | — | ✅ | ✅ |
+| 兼容 16 位色程序 | — | ✅ | ✅ |
+| 界面语言 | 简体中文 | 简体中文、英文；设置中切换，下次启动生效 | 简体中文、英文；设置中切换，下次启动生效 |
+| Windows 安装包 | 可用仓库脚本自行构建中文安装包 | itch.io 离线便携 ZIP（$19.99 一次买断） | GitHub、GitCode 提供中英文安装包 |
+| 自动更新（含 OCR 组件） | — | — | ✅ |
+| 在线账号与官方支持 | — | 免账号免联网（一次买断） | ✅ |
 
 新功能优先在[官网版本](https://keypresser.onepeak.cn/keypresser-next.html)更新；Community 会择机同步部分能力，但不等价于官网版功能集。
 
@@ -87,3 +87,4 @@ MIT — 见 [LICENSE](LICENSE)。第三方组件见 [NOTICE](NOTICE)。
 
 - [KeyPresserNext 独立官网](https://keypressernext.onepeak.cn/)
 - [原中文下载页](https://keypresser.onepeak.cn/keypresser-next.html)
+- [itch.io 离线买断便携版（$19.99）](https://finnwang.itch.io/keypressernext)
