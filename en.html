@@ -7,7 +7,7 @@
   <meta name="description" content="Download KeyPresserNext v1.2.7 for Windows and macOS (Apple Silicon). Record, edit, and replay keyboard, mouse, image, and OCR text actions in one unified editor with MCP and DeepSeek Harness support. 15-day trial.">
   <meta name="author" content="KeyPresserNext">
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
-  <meta name="theme-color" content="#090b0e">
+  <meta name="theme-color" content="#ffffff">
   <meta name="application-name" content="KeyPresserNext">
   <link rel="canonical" href="https://keypressernext.onepeak.cn/en.html">
   <link rel="alternate" hreflang="zh-CN" href="https://keypressernext.onepeak.cn/">
@@ -30,9 +30,6 @@
   <link rel="apple-touch-icon" href="keypresser-next-logo.png">
   <link rel="alternate" type="text/plain" href="https://keypresser.onepeak.cn/llms.txt" title="LLM summary">
   <link rel="alternate" type="text/plain" href="https://keypresser.onepeak.cn/llms-full.txt" title="LLM full summary">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="language.js" defer></script>
   <script src="site.js" defer></script>
@@ -126,12 +123,10 @@
   </script>
 </head>
 <body>
-  <div class="backdrop" aria-hidden="true"></div>
-
   <nav class="site-nav">
     <div class="nav-inner">
       <a href="en.html" class="nav-brand">
-        <img src="keypresser-next-logo.png" alt="KeyPresserNext" width="28" height="28">
+        <img src="keypresser-next-logo.png" alt="KeyPresserNext" width="24" height="24">
         <span>KeyPresserNext</span>
       </a>
       <div class="nav-links">
@@ -146,7 +141,7 @@
         <a class="language-switch" href="index.html" lang="zh-CN" hreflang="zh-CN">简体中文</a>
         <a class="nav-cta" href="#download">Download</a>
         <button class="nav-menu-btn" id="nav-menu-btn" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-drawer">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
       </div>
     </div>
@@ -162,22 +157,19 @@
   </div>
 
   <main>
-    <!-- Hero -->
+    <!-- Hero (#FFFFFF) -->
     <header class="hero">
       <div class="container">
-        <div class="hero-eyebrow">
-          <span class="dot" aria-hidden="true"></span>
-          <span>v1.2.7 · Now on Windows &amp; macOS</span>
-        </div>
-        <h1 class="hero-title">Record, edit, and run <span class="accent">desktop workflows.</span></h1>
-        <p class="hero-sub">KeyPresserNext · Next-generation automation action editor</p>
+        <p class="hero-eyebrow">New in v1.2.7 · Now on Windows &amp; macOS</p>
+        <h1 class="hero-title">Record, edit, and run<br><span class="accent">desktop workflows.</span></h1>
+        <p class="hero-sub">KeyPresserNext · Automation action editor</p>
         <p class="hero-lead">
           Combine keyboard, mouse, image matching, and <strong>OCR text recognition</strong> in one editable list.
-          Switch between sequential and independent execution, or let <strong>MCP / DeepSeek Harness</strong> agents bind windows, edit rows, troubleshoot modes, and run scripts.
+          Switch between sequential and independent execution, or let <strong>MCP / DeepSeek Harness</strong> agents drive the app live.
           Free <strong>15-day trial</strong>, no signup required.
         </p>
 
-        <!-- OS-Aware Download Dock -->
+        <!-- Clean Segmented Download Control -->
         <div class="download-dock" id="download" data-os-tabs>
           <div class="os-tabs" role="tablist" aria-label="Choose operating system">
             <button type="button" class="os-tab active" role="tab" aria-selected="true" data-os-tab="win">
@@ -193,69 +185,71 @@
           <div class="os-panel active" role="tabpanel" data-os-panel="win">
             <div class="dl-buttons">
               <a class="btn btn-primary" href="https://github.com/FinnWang-CN/KeyPresserNext/releases/download/KeyPresserNext1.2.7/KeyPresserNext-1.2.7-setup.exe" target="_blank" rel="noopener noreferrer">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11m0 0l-4.5-4.5M12 14l4.5-4.5"/><path d="M4 17.5V19a2 2 0 002 2h12a2 2 0 002-2v-1.5"/></svg>
-                <span>Download Windows 1.2.7 · GitHub</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11m0 0l-4.5-4.5M12 14l4.5-4.5"/><path d="M4 17.5V19a2 2 0 002 2h12a2 2 0 002-2v-1.5"/></svg>
+                <span>Download for Windows 1.2.7</span>
               </a>
               <a class="btn btn-secondary" href="https://gitcode.com/FinnWang/Keypressernext/releases/download/KeyPresserNext1.2.7/KeyPresserNext-1.2.7-setup.exe" target="_blank" rel="noopener noreferrer">GitCode mirror</a>
             </div>
-            <p class="dl-meta"><strong>Windows 10 / 11 · 64-bit</strong> · Bilingual installer (EN / ZH) · SHA-256 verified updates · 15-day trial</p>
+            <p class="dl-meta"><strong>Windows 10 / 11 · 64-bit</strong> · Bilingual installer (EN / ZH) · SHA-256 verified updates</p>
           </div>
 
           <div class="os-panel" role="tabpanel" data-os-panel="mac" hidden>
             <div class="dl-buttons">
               <a class="btn btn-primary" href="https://github.com/FinnWang-CN/KeyPresserNext/releases/download/KeyPresserNext1.2.7/KeyPresserNext-1.2.7-mac.dmg" target="_blank" rel="noopener noreferrer">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11m0 0l-4.5-4.5M12 14l4.5-4.5"/><path d="M4 17.5V19a2 2 0 002 2h12a2 2 0 002-2v-1.5"/></svg>
-                <span>Download macOS 1.2.7 (.dmg) · GitHub</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11m0 0l-4.5-4.5M12 14l4.5-4.5"/><path d="M4 17.5V19a2 2 0 002 2h12a2 2 0 002-2v-1.5"/></svg>
+                <span>Download for macOS 1.2.7 (.dmg)</span>
               </a>
               <a class="btn btn-secondary" href="https://gitcode.com/FinnWang/Keypressernext/releases/download/KeyPresserNext1.2.7/KeyPresserNext-1.2.7-mac.dmg" target="_blank" rel="noopener noreferrer">GitCode mirror</a>
             </div>
             <p class="dl-meta"><strong>macOS 12.3+ · Apple Silicon</strong> · ScreenCaptureKit &amp; Apple Vision OCR · Native .dmg auto-updates</p>
             <div class="dl-note">
-              <span>If Gatekeeper blocks first launch, run:</span>
+              <span>If Gatekeeper blocks first launch:</span>
               <code>xattr -cr /Applications/KeyPresserNext.app</code>
               <button type="button" class="copy-btn" data-copy="xattr -cr /Applications/KeyPresserNext.app">Copy</button>
             </div>
           </div>
         </div>
 
-        <!-- Framed App Preview -->
-        <div class="showcase reveal">
-          <div class="showcase-tabs" role="tablist" aria-label="Switch screenshot">
-            <button type="button" class="showcase-tab active" role="tab" aria-selected="true" data-shot-tab="editor">Action Editor</button>
-            <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-shot-tab="hotkeys">Hotkey Settings</button>
-          </div>
-          <div class="app-frame">
-            <div class="app-frame-bar">
-              <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-              <span class="window-title">KeyPresserNext — v1.2.7</span>
-              <span style="width:42px;" aria-hidden="true"></span>
+        <!-- Product Showcase Stage -->
+        <div class="showcase">
+          <div class="showcase-stage">
+            <div class="app-frame">
+              <div class="app-frame-bar">
+                <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                <span class="window-title">KeyPresserNext 1.2.7</span>
+                <span style="width:45px;" aria-hidden="true"></span>
+              </div>
+              <div class="showcase-panel active" role="tabpanel" data-shot-panel="editor">
+                <img src="editor-en.png" alt="KeyPresserNext in English showing window binding, sequential run mode, and action rows" width="1200" height="675" loading="eager" data-zoom>
+                <p class="showcase-caption">Click to enlarge · Unified action editor with window binding, execution modes, and preflight tests</p>
+              </div>
+              <div class="showcase-panel" role="tabpanel" data-shot-panel="hotkeys" hidden>
+                <img src="shortcuts-en.png" alt="English Hotkey settings dialog showing F9 for running and F8 for recording" width="460" height="541" loading="lazy" data-zoom>
+                <p class="showcase-caption">Click to enlarge · Customizable global hotkeys for recording (F8) and running (F9)</p>
+              </div>
             </div>
-            <div class="showcase-panel active" role="tabpanel" data-shot-panel="editor">
-              <img src="editor-en.png" alt="KeyPresserNext in English showing window binding, sequential run mode, and action rows" width="1200" height="675" loading="eager" data-zoom>
-              <p class="showcase-caption">Click to enlarge · Unified action editor with window binding, execution modes, and preflight tests</p>
-            </div>
-            <div class="showcase-panel" role="tabpanel" data-shot-panel="hotkeys" hidden>
-              <img src="shortcuts-en.png" alt="English Hotkey settings dialog showing F9 for running and F8 for recording" width="460" height="541" loading="lazy" data-zoom>
-              <p class="showcase-caption">Click to enlarge · Customizable global hotkeys for recording (F8) and running (F9)</p>
+            <div class="showcase-tabs" role="tablist" aria-label="Switch screenshot">
+              <button type="button" class="showcase-tab active" role="tab" aria-selected="true" data-shot-tab="editor">Action Editor</button>
+              <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-shot-tab="hotkeys">Hotkey Settings</button>
             </div>
           </div>
         </div>
       </div>
     </header>
 
-    <!-- Bento Features -->
-    <section class="section" id="features">
+    <!-- Bento Features (#F5F5F7) -->
+    <section class="section band-gray" id="features">
       <div class="container">
         <div class="section-head reveal">
           <span class="section-label">Features</span>
-          <h2>Built for automation you can inspect and maintain</h2>
-          <p>Stop juggling separate tools or brittle recordings. Every action, delay, coordinate, and recognition target lives in one editable workflow.</p>
+          <h2>Built for clarity and control.</h2>
+          <p>Stop juggling separate tools or brittle recordings. Every action, delay, coordinate, and recognition target lives in one editable list.</p>
         </div>
 
         <div class="bento-grid">
           <article class="bento-card wide reveal">
             <div class="bento-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
             </div>
             <h3>Unified action editor</h3>
             <p>Author keyboard, mouse, image matching, and OCR text actions in one list. Drag to reorder, undo/redo changes, bulk-import CSV rows, and save portable <code>.kpn</code> files with companion <code>.assets</code> folders.</p>
@@ -283,7 +277,7 @@
 
           <article class="bento-card reveal">
             <div class="bento-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
             </div>
             <h3>Sequential or independent</h3>
             <p>Step through actions in strict order, or flip to independent mode so each row runs on its own timer with key-hold support.</p>
@@ -296,7 +290,7 @@
 
           <article class="bento-card reveal">
             <div class="bento-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg>
             </div>
             <h3>Record and edit</h3>
             <p>Press <kbd>F8</kbd> to capture keyboard and mouse events as separate, editable down/up rows. Fine-tune coordinates and timings without re-recording.</p>
@@ -304,7 +298,7 @@
 
           <article class="bento-card reveal">
             <div class="bento-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>
             </div>
             <h3>Native cross-platform engines</h3>
             <p><strong>NextCore</strong> powers Windows (<code>dx</code>, <code>gdi</code>, 32-bit hooks, 16-bit color compat). Native <strong>ScreenCaptureKit</strong>, <code>CGEvent</code>, and <strong>Apple Vision OCR</strong> power macOS. Run preflight capture and input tests before starting.</p>
@@ -312,22 +306,22 @@
 
           <article class="bento-card reveal">
             <div class="bento-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
             </div>
             <h3>Verified updates &amp; bilingual UI</h3>
-            <p>Built-in updater checks the official manifest with GitHub/GitCode API fallback and validates SHA-256 checksums for Windows <code>.exe</code> and macOS <code>.dmg</code> packages (with in-place bundle swap). Switch between English and Simplified Chinese anytime.</p>
+            <p>Built-in updater checks the official manifest with GitHub/GitCode fallback and validates SHA-256 checksums for Windows <code>.exe</code> and macOS <code>.dmg</code> packages. Switch between English and Simplified Chinese anytime.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- AI Agent Section -->
-    <section class="section" id="agent">
+    <!-- AI Agent Contrast Band (#0A0A0C) -->
+    <section class="section band-dark" id="agent">
       <div class="container">
         <div class="section-head reveal">
           <span class="section-label">AI Agent Native</span>
-          <h2>Control KeyPresserNext through your agent</h2>
-          <p>Connect via MCP or DeepSeek Harness (DSH). Describe the workflow you want—or tell your agent when clicks or capture fail so it can switch modes and test live.</p>
+          <h2>Just tell your agent what to do.</h2>
+          <p>Connect via MCP or DeepSeek Harness (DSH). Describe the workflow you want—or let your agent troubleshoot input and capture modes live.</p>
         </div>
 
         <div class="agent-grid reveal">
@@ -355,7 +349,7 @@ test_key({ key: "Ctrl+S" }) → ok</pre>
             </div>
             <div class="term-footer">
               <span>Tool name: <code>keypressernext</code> · Live UI sync</span>
-              <a href="https://www.bilibili.com/video/BV1tk8c6tEES/" target="_blank" rel="noopener noreferrer">Watch demo video →</a>
+              <a href="https://www.bilibili.com/video/BV1tk8c6tEES/" target="_blank" rel="noopener noreferrer">Watch demo video ›</a>
             </div>
           </div>
 
@@ -399,12 +393,12 @@ test_key({ key: "Ctrl+S" }) → ok</pre>
       </div>
     </section>
 
-    <!-- 5-Step Workflow -->
-    <section class="section" id="workflow">
+    <!-- 5-Step Quick Start (#FFFFFF) -->
+    <section class="section band-light" id="workflow">
       <div class="container">
         <div class="section-head reveal">
           <span class="section-label">Quick Start</span>
-          <h2>Up and running in five steps</h2>
+          <h2>Up and running in five steps.</h2>
           <p>No scripting required—build and verify your first workflow in minutes.</p>
           <div class="hotkey-strip">
             <span><kbd>F8</kbd> Record</span>
@@ -461,12 +455,12 @@ test_key({ key: "Ctrl+S" }) → ok</pre>
       </div>
     </section>
 
-    <!-- Comparison -->
-    <section class="section" id="compare">
+    <!-- Comparison (#F5F5F7) -->
+    <section class="section band-gray" id="compare">
       <div class="container">
         <div class="section-head reveal">
           <span class="section-label">Compare</span>
-          <h2>KeyPresserNext vs. Classic KeyPresser</h2>
+          <h2>KeyPresserNext vs. Classic.</h2>
           <p>The classic edition stays maintained. Choose Next for the unified editor, macOS support, and native AI agent workflows.</p>
         </div>
         <div class="compare-wrap reveal">
@@ -520,12 +514,12 @@ test_key({ key: "Ctrl+S" }) → ok</pre>
       </div>
     </section>
 
-    <!-- FAQ -->
-    <section class="section" id="faq">
+    <!-- FAQ (#FFFFFF) -->
+    <section class="section band-light" id="faq">
       <div class="container">
         <div class="section-head reveal">
           <span class="section-label">FAQ</span>
-          <h2>Frequently asked questions</h2>
+          <h2>Frequently asked questions.</h2>
         </div>
         <div class="faq-list reveal">
           <details open>
@@ -564,15 +558,15 @@ test_key({ key: "Ctrl+S" }) → ok</pre>
       </div>
     </section>
 
-    <!-- CTA -->
-    <section class="section" style="border-top:none;padding-top:12px;">
+    <!-- Bottom CTA -->
+    <section class="section band-light" style="padding-top:16px;padding-bottom:88px;">
       <div class="container">
         <div class="cta-card reveal">
-          <h2>Try KeyPresserNext 1.2.7</h2>
-          <p>Windows &amp; macOS · 15-day no-signup trial · Support: finnsoft@qq.com</p>
+          <h2>Start automating today.</h2>
+          <p>v1.2.7 · Windows &amp; macOS · 15-day no-signup trial · Support: finnsoft@qq.com</p>
           <div class="cta-actions">
             <a class="btn btn-primary" href="#download-win">Download for Windows</a>
-            <a class="btn btn-secondary" href="#download-mac">Download for macOS (.dmg)</a>
+            <a class="btn btn-secondary" href="#download-mac">Download for macOS</a>
             <a class="btn btn-ghost" href="https://keypresser.onepeak.cn/index-en.html#download">Classic KeyPresser</a>
           </div>
         </div>
