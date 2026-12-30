@@ -31,6 +31,18 @@
   <link rel="alternate" type="text/plain" href="https://keypresser.onepeak.cn/llms.txt" title="LLM summary">
   <link rel="alternate" type="text/plain" href="https://keypresser.onepeak.cn/llms-full.txt" title="LLM full summary">
   <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      var h = location.hash;
+      var os = h === '#download-mac' ? 'mac' : h === '#download-win' ? 'win' : null;
+      if (!os) {
+        var p = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || '';
+        var ua = navigator.userAgent || '';
+        os = /mac/i.test(p) || /macintosh|mac os x/i.test(ua) ? 'mac' : 'win';
+      }
+      document.documentElement.dataset.os = os;
+    })();
+  </script>
   <script src="language.js" defer></script>
   <script src="site.js" defer></script>
   <script type="application/ld+json">
@@ -213,15 +225,19 @@
         <!-- Product Showcase Stage -->
         <div class="showcase">
           <div class="showcase-stage">
-            <div class="app-frame">
+            <div class="app-frame" data-frame-os="mac">
               <div class="app-frame-bar">
                 <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-                <span class="window-title">KeyPresserNext 1.2.7</span>
+                <span class="window-title" id="showcase-title">KeyPresserNext 1.2.7 — macOS</span>
                 <span style="width:45px;" aria-hidden="true"></span>
               </div>
-              <div class="showcase-panel active" role="tabpanel" data-shot-panel="editor">
-                <img src="editor-en.png" alt="KeyPresserNext in English showing window binding, sequential run mode, and action rows" width="1200" height="675" loading="eager" data-zoom>
-                <p class="showcase-caption">Click to enlarge · Unified action editor with window binding, execution modes, and preflight tests</p>
+              <div class="showcase-panel active" role="tabpanel" data-shot-panel="mac">
+                <img src="mac-preview-en.png" alt="KeyPresserNext native macOS editor showing ScreenCaptureKit, CGEvent, OCR, and action rows" width="1840" height="1380" loading="eager" data-zoom>
+                <p class="showcase-caption">Click to enlarge · Native macOS editor (ScreenCaptureKit / CGEvent / Apple Vision OCR)</p>
+              </div>
+              <div class="showcase-panel" role="tabpanel" data-shot-panel="win" hidden>
+                <img src="editor-en.png" alt="KeyPresserNext Windows editor in English showing window binding, sequential run mode, and action rows" width="1200" height="675" loading="lazy" data-zoom>
+                <p class="showcase-caption">Click to enlarge · Windows action editor with window binding, execution modes, and preflight tests</p>
               </div>
               <div class="showcase-panel" role="tabpanel" data-shot-panel="hotkeys" hidden>
                 <img src="shortcuts-en.png" alt="English Hotkey settings dialog showing F9 for running and F8 for recording" width="460" height="541" loading="lazy" data-zoom>
@@ -229,7 +245,8 @@
               </div>
             </div>
             <div class="showcase-tabs" role="tablist" aria-label="Switch screenshot">
-              <button type="button" class="showcase-tab active" role="tab" aria-selected="true" data-shot-tab="editor">Action Editor</button>
+              <button type="button" class="showcase-tab active" role="tab" aria-selected="true" data-shot-tab="mac">macOS Editor</button>
+              <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-shot-tab="win">Windows Editor</button>
               <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-shot-tab="hotkeys">Hotkey Settings</button>
             </div>
           </div>
@@ -565,8 +582,8 @@ test_key({ key: "Ctrl+S" }) → ok</pre>
           <h2>Start automating today.</h2>
           <p>v1.2.7 · Windows &amp; macOS · 15-day no-signup trial · Support: finnsoft@qq.com</p>
           <div class="cta-actions">
-            <a class="btn btn-primary" href="#download-win">Download for Windows</a>
-            <a class="btn btn-secondary" href="#download-mac">Download for macOS</a>
+            <a class="btn btn-primary" data-cta-os="win" href="#download-win">Download for Windows</a>
+            <a class="btn btn-secondary" data-cta-os="mac" href="#download-mac">Download for macOS</a>
             <a class="btn btn-ghost" href="https://keypresser.onepeak.cn/index-en.html#download">Classic KeyPresser</a>
           </div>
         </div>

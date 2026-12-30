@@ -1,12 +1,48 @@
 (() => {
   const isEnglish = document.documentElement.lang.toLowerCase().startsWith('en');
 
-  // 1. OS-aware Download Dock
   const osTabs = Array.from(document.querySelectorAll('[data-os-tab]'));
   const osPanels = Array.from(document.querySelectorAll('[data-os-panel]'));
+  const shotTabs = Array.from(document.querySelectorAll('[data-shot-tab]'));
+  const shotPanels = Array.from(document.querySelectorAll('[data-shot-panel]'));
+  const appFrame = document.querySelector('.app-frame');
+  const showcaseTitle = document.getElementById('showcase-title');
+  const ctaBtns = Array.from(document.querySelectorAll('[data-cta-os]'));
 
-  const activateOs = (os) => {
+  const setShowcaseTab = (key) => {
+    if (!shotTabs.length) return;
+    shotTabs.forEach((t) => {
+      const on = t.getAttribute('data-shot-tab') === key;
+      t.classList.toggle('active', on);
+      t.setAttribute('aria-selected', String(on));
+    });
+    shotPanels.forEach((p) => {
+      const on = p.getAttribute('data-shot-panel') === key;
+      p.classList.toggle('active', on);
+      p.hidden = !on;
+    });
+    if (appFrame) {
+      appFrame.dataset.frameOs = key === 'win' ? 'win' : 'mac';
+    }
+    if (showcaseTitle) {
+      if (key === 'mac') {
+        showcaseTitle.textContent = 'KeyPresserNext 1.2.7 — macOS';
+      } else if (key === 'win') {
+        showcaseTitle.textContent = 'KeyPresserNext 1.2.7 — Windows';
+      } else if (key === 'hotkeys') {
+        showcaseTitle.textContent = 'Hotkey Settings';
+      } else {
+        showcaseTitle.textContent = 'KeyPresserNext — MCP & DSH';
+      }
+    }
+  };
+
+  // 1. OS-aware Download Dock + synchronized showcase & CTA priority
+  const activateOs = (os, syncShowcase = true) => {
     const target = os === 'mac' ? 'mac' : 'win';
+    document.documentElement.dataset.os = target;
+    document.documentElement.classList.add('os-ready');
+
     osTabs.forEach((btn) => {
       const active = btn.dataset.osTab === target;
       btn.classList.toggle('active', active);
@@ -17,54 +53,67 @@
       panel.classList.toggle('active', active);
       panel.hidden = !active;
     });
+    ctaBtns.forEach((btn) => {
+      const isActive = btn.dataset.ctaOs === target;
+      btn.classList.toggle('btn-primary', isActive);
+      btn.classList.toggle('btn-secondary', !isActive);
+      btn.classList.toggle('cta-lead-os', isActive);
+    });
+    if (syncShowcase) {
+      setShowcaseTab(target);
+    }
+  };
+
+  const detectOs = () => {
+    if (location.hash === '#download-mac') return 'mac';
+    if (location.hash === '#download-win') return 'win';
+    if (document.documentElement.dataset.os === 'mac' || document.documentElement.dataset.os === 'win') {
+      return document.documentElement.dataset.os;
+    }
+    const platform = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || '';
+    const ua = navigator.userAgent || '';
+    if (/mac/i.test(platform) || /macintosh|mac os x/i.test(ua)) return 'mac';
+    return 'win';
   };
 
   if (osTabs.length) {
-    const detectOs = () => {
-      if (location.hash === '#download-mac') return 'mac';
-      if (location.hash === '#download-win') return 'win';
-      const platform = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || '';
-      const ua = navigator.userAgent || '';
-      if (/mac/i.test(platform) || /macintosh|mac os x/i.test(ua)) return 'mac';
-      return 'win';
-    };
-
-    activateOs(detectOs());
+    activateOs(detectOs(), true);
     osTabs.forEach((btn) => {
-      btn.addEventListener('click', () => activateOs(btn.dataset.osTab));
+      btn.addEventListener('click', () => activateOs(btn.dataset.osTab, true));
     });
     window.addEventListener('hashchange', () => {
-      if (location.hash === '#download-mac') activateOs('mac');
-      if (location.hash === '#download-win') activateOs('win');
+      if (location.hash === '#download-mac') activateOs('mac', true);
+      if (location.hash === '#download-win') activateOs('win', true);
     });
   }
 
-  // 2. Generic tab groups (screenshot showcase, MCP/DSH setup)
-  const bindTabGroup = (tabAttr, panelAttr) => {
-    const tabs = Array.from(document.querySelectorAll(`[${tabAttr}]`));
-    const panels = Array.from(document.querySelectorAll(`[${panelAttr}]`));
-    if (!tabs.length) return;
-    tabs.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const key = btn.getAttribute(tabAttr);
-        tabs.forEach((t) => {
-          const on = t === btn;
-          t.classList.toggle('active', on);
-          t.setAttribute('aria-selected', String(on));
-        });
-        panels.forEach((p) => {
-          const on = p.getAttribute(panelAttr) === key;
-          p.classList.toggle('active', on);
-          p.hidden = !on;
-        });
+  // 2. Screenshot showcase tabs
+  shotTabs.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      setShowcaseTab(btn.getAttribute('data-shot-tab'));
+    });
+  });
+
+  // 3. Setup tabs (MCP / DSH)
+  const setupTabs = Array.from(document.querySelectorAll('[data-setup-tab]'));
+  const setupPanels = Array.from(document.querySelectorAll('[data-setup-panel]'));
+  setupTabs.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const key = btn.getAttribute('data-setup-tab');
+      setupTabs.forEach((t) => {
+        const on = t === btn;
+        t.classList.toggle('active', on);
+        t.setAttribute('aria-selected', String(on));
+      });
+      setupPanels.forEach((p) => {
+        const on = p.getAttribute('data-setup-panel') === key;
+        p.classList.toggle('active', on);
+        p.hidden = !on;
       });
     });
-  };
+  });
 
-  bindTabGroup('data-shot-tab', 'data-shot-panel');
-  bindTabGroup('data-setup-tab', 'data-setup-panel');
-
-  // 3. AI Agent Prompt Switcher
+  // 4. AI Agent Prompt Switcher
   const promptData = isEnglish
     ? {
         bind: {
@@ -129,7 +178,7 @@
     });
   });
 
-  // 4. Copy buttons
+  // 5. Copy buttons
   document.querySelectorAll('[data-copy]').forEach((btn) => {
     const orig = btn.textContent;
     btn.addEventListener('click', async () => {
@@ -147,7 +196,7 @@
     });
   });
 
-  // 5. Lightbox modal
+  // 6. Lightbox modal
   const lightbox = document.getElementById('lightbox');
   const lightboxImg = document.getElementById('lightbox-img');
   const closeBtn = document.getElementById('lightbox-close');
@@ -179,7 +228,7 @@
     if (e.key === 'Escape') closeLightbox();
   });
 
-  // 6. Mobile drawer toggle
+  // 7. Mobile drawer toggle
   const menuBtn = document.getElementById('nav-menu-btn');
   const drawer = document.getElementById('mobile-drawer');
   if (menuBtn && drawer) {
@@ -195,7 +244,7 @@
     });
   }
 
-  // 7. Subtle scroll reveal
+  // 8. Subtle scroll reveal
   const reveals = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     const io = new IntersectionObserver(

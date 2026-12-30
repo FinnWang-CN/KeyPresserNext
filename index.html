@@ -31,6 +31,18 @@
   <link rel="alternate" type="text/plain" href="https://keypresser.onepeak.cn/llms.txt" title="LLM summary">
   <link rel="alternate" type="text/plain" href="https://keypresser.onepeak.cn/llms-full.txt" title="LLM full summary">
   <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      var h = location.hash;
+      var os = h === '#download-mac' ? 'mac' : h === '#download-win' ? 'win' : null;
+      if (!os) {
+        var p = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || '';
+        var ua = navigator.userAgent || '';
+        os = /mac/i.test(p) || /macintosh|mac os x/i.test(ua) ? 'mac' : 'win';
+      }
+      document.documentElement.dataset.os = os;
+    })();
+  </script>
   <script src="language.js" defer></script>
   <script src="site.js" defer></script>
   <script type="application/ld+json">
@@ -253,15 +265,19 @@
         <!-- Product Showcase Stage (#F5F5F7 framing dark app) -->
         <div class="showcase">
           <div class="showcase-stage">
-            <div class="app-frame">
+            <div class="app-frame" data-frame-os="mac">
               <div class="app-frame-bar">
                 <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-                <span class="window-title">KeyPresserNext 1.2.7</span>
+                <span class="window-title" id="showcase-title">KeyPresserNext 1.2.7 — macOS</span>
                 <span style="width:45px;" aria-hidden="true"></span>
               </div>
-              <div class="showcase-panel active" role="tabpanel" data-shot-panel="main">
-                <img src="keypresser-next-preview.png" alt="KeyPresserNext 主界面：窗口绑定、动作行列表、运行参数与日志" width="782" height="822" loading="eager" data-zoom>
-                <p class="showcase-caption">点击放大 · 窗口绑定、动作行列表、运行前测试与实时日志一览无余</p>
+              <div class="showcase-panel active" role="tabpanel" data-shot-panel="mac">
+                <img src="mac-preview-zh.png" alt="KeyPresserNext macOS 原生界面：ScreenCaptureKit、CGEvent、OCR 找文字与动作行编辑" width="1840" height="1380" loading="eager" data-zoom>
+                <p class="showcase-caption">点击放大 · macOS 原生界面（ScreenCaptureKit / CGEvent / Apple Vision OCR）</p>
+              </div>
+              <div class="showcase-panel" role="tabpanel" data-shot-panel="win" hidden>
+                <img src="keypresser-next-preview.png" alt="KeyPresserNext Windows 主界面：窗口绑定、动作行列表、运行参数与日志" width="782" height="822" loading="lazy" data-zoom>
+                <p class="showcase-caption">点击放大 · Windows 主界面（窗口绑定、动作行列表、运行前测试与实时日志）</p>
               </div>
               <div class="showcase-panel" role="tabpanel" data-shot-panel="agent" hidden>
                 <img src="keypresser-next-promo-1.2.1.png" alt="KeyPresserNext 支持 DeepSeek Harness、Cursor、Claude Code、Codex、Trae、CodeBuddy 等 Agent 联用" width="2820" height="1200" loading="lazy" data-zoom>
@@ -269,7 +285,8 @@
               </div>
             </div>
             <div class="showcase-tabs" role="tablist" aria-label="界面预览切换">
-              <button type="button" class="showcase-tab active" role="tab" aria-selected="true" data-shot-tab="main">主界面预览</button>
+              <button type="button" class="showcase-tab active" role="tab" aria-selected="true" data-shot-tab="mac">macOS 界面</button>
+              <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-shot-tab="win">Windows 界面</button>
               <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-shot-tab="agent">MCP &amp; DSH 联用</button>
             </div>
           </div>
@@ -605,8 +622,8 @@ test_key({ key: "Ctrl+S" }) → ok</pre>
           <h2>立即开始使用 KeyPresserNext。</h2>
           <p>v1.2.7 · Windows &amp; macOS 双平台 · 15 天免注册试用 · QQ 交流群 901882848</p>
           <div class="cta-actions">
-            <a class="btn btn-primary" href="#download-win">下载 Windows 版</a>
-            <a class="btn btn-secondary" href="#download-mac">下载 macOS 版</a>
+            <a class="btn btn-primary" data-cta-os="win" href="#download-win">下载 Windows 版</a>
+            <a class="btn btn-secondary" data-cta-os="mac" href="#download-mac">下载 macOS 版</a>
             <a class="btn btn-ghost" href="https://keypresser.onepeak.cn/#download">前往经典版 KeyPresser</a>
           </div>
         </div>

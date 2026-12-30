@@ -471,6 +471,40 @@ kbd {
   display: block;
 }
 
+/* Zero-flash pre-paint OS defaults via html[data-os] */
+html[data-os="mac"] [data-os-panel="win"],
+html[data-os="mac"] [data-shot-panel="win"] {
+  display: none !important;
+}
+html[data-os="mac"] [data-os-panel="mac"],
+html[data-os="mac"] [data-shot-panel="mac"] {
+  display: block;
+}
+html[data-os="win"] [data-os-panel="mac"],
+html[data-os="win"] [data-shot-panel="mac"] {
+  display: none !important;
+}
+html[data-os="win"] [data-os-panel="win"],
+html[data-os="win"] [data-shot-panel="win"] {
+  display: block;
+}
+/* Once JS hydrates active tab classes, let explicit tab clicks win */
+html.os-ready [data-os-panel],
+html.os-ready [data-shot-panel] {
+  display: none !important;
+}
+html.os-ready [data-os-panel].active,
+html.os-ready [data-shot-panel].active {
+  display: block !important;
+}
+/* Avoid double titlebars when showing Windows screenshots that already include one */
+.app-frame[data-frame-os="win"] .app-frame-bar {
+  display: none;
+}
+.cta-actions .cta-lead-os {
+  order: -1;
+}
+
 .dl-buttons {
   display: flex;
   align-items: center;
