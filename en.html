@@ -30,7 +30,7 @@
   <link rel="apple-touch-icon" href="keypresser-next-logo.png">
   <link rel="alternate" type="text/plain" href="https://keypresser.onepeak.cn/llms.txt" title="LLM summary">
   <link rel="alternate" type="text/plain" href="https://keypresser.onepeak.cn/llms-full.txt" title="LLM full summary">
-  <link rel="stylesheet" href="styles.css?v=20261230e">
+  <link rel="stylesheet" href="styles.css?v=20261230f">
   <script>
     (function () {
       var d = document.documentElement;
@@ -52,8 +52,8 @@
       if (m) m.setAttribute('content', t === 'dark' ? '#000000' : '#ffffff');
     })();
   </script>
-  <script src="language.js?v=20261230e" defer></script>
-  <script src="site.js?v=20261230e" defer></script>
+  <script src="language.js?v=20261230f" defer></script>
+  <script src="site.js?v=20261230f" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -246,21 +246,19 @@
               </div>
               <div class="showcase-panel active" role="tabpanel" data-shot-panel="mac">
                 <img src="mac-preview-en.png" alt="KeyPresserNext native macOS editor showing ScreenCaptureKit, CGEvent, OCR, and action rows" width="1840" height="1380" loading="eager" data-zoom>
-                <p class="showcase-caption">Click to enlarge · Native macOS editor (ScreenCaptureKit / CGEvent / Apple Vision OCR)</p>
               </div>
               <div class="showcase-panel" role="tabpanel" data-shot-panel="win" hidden>
                 <img src="editor-en.png" alt="KeyPresserNext Windows editor in English showing window binding, sequential run mode, and action rows" width="1200" height="675" loading="lazy" data-zoom>
-                <p class="showcase-caption">Click to enlarge · Windows action editor with window binding, execution modes, and preflight tests</p>
               </div>
               <div class="showcase-panel" role="tabpanel" data-shot-panel="hotkeys" hidden>
                 <img src="shortcuts-en.png" alt="English Hotkey settings dialog showing F9 for running and F8 for recording" width="460" height="541" loading="lazy" data-zoom>
-                <p class="showcase-caption">Click to enlarge · Customizable global hotkeys for recording (F8) and running (F9)</p>
               </div>
             </div>
+            <p class="showcase-caption" id="showcase-caption">Click to enlarge · Native macOS editor (ScreenCaptureKit / CGEvent / Apple Vision OCR)</p>
             <div class="showcase-tabs" role="tablist" aria-label="Switch screenshot">
-              <button type="button" class="showcase-tab active" role="tab" aria-selected="true" data-shot-tab="mac">macOS Editor</button>
-              <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-shot-tab="win">Windows Editor</button>
-              <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-shot-tab="hotkeys">Hotkey Settings</button>
+              <button type="button" class="showcase-tab active" role="tab" aria-selected="true" data-shot-tab="mac" data-caption="Click to enlarge · Native macOS editor (ScreenCaptureKit / CGEvent / Apple Vision OCR)">macOS Editor</button>
+              <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-shot-tab="win" data-caption="Click to enlarge · Windows action editor with window binding, execution modes, and preflight tests">Windows Editor</button>
+              <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-shot-tab="hotkeys" data-caption="Click to enlarge · Customizable global hotkeys for recording (F8) and running (F9)">Hotkey Settings</button>
             </div>
           </div>
         </div>

@@ -66,12 +66,15 @@
   const appFrame = document.querySelector('.app-frame');
   const appFrameBar = document.querySelector('.app-frame-bar');
   const showcaseTitle = document.getElementById('showcase-title');
+  const showcaseCaption = document.getElementById('showcase-caption');
   const ctaBtns = Array.from(document.querySelectorAll('[data-cta-os]'));
 
   const setShowcaseTab = (key) => {
     if (!shotTabs.length) return;
+    let activeTab = null;
     shotTabs.forEach((t) => {
       const on = t.getAttribute('data-shot-tab') === key;
+      if (on) activeTab = t;
       t.classList.toggle('active', on);
       t.setAttribute('aria-selected', String(on));
     });
@@ -80,6 +83,9 @@
       p.classList.toggle('active', on);
       p.hidden = !on;
     });
+    if (showcaseCaption && activeTab && activeTab.dataset.caption) {
+      showcaseCaption.textContent = activeTab.dataset.caption;
+    }
     const showMacBar = key === 'mac';
     if (appFrame) {
       appFrame.dataset.frameOs = showMacBar ? 'mac' : 'plain';
