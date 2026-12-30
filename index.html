@@ -30,9 +30,10 @@
   <link rel="apple-touch-icon" href="keypresser-next-logo.png">
   <link rel="alternate" type="text/plain" href="https://keypresser.onepeak.cn/llms.txt" title="LLM summary">
   <link rel="alternate" type="text/plain" href="https://keypresser.onepeak.cn/llms-full.txt" title="LLM full summary">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20261230e">
   <script>
     (function () {
+      var d = document.documentElement;
       var h = location.hash;
       var os = h === '#download-mac' ? 'mac' : h === '#download-win' ? 'win' : null;
       if (!os) {
@@ -40,11 +41,19 @@
         var ua = navigator.userAgent || '';
         os = /mac/i.test(p) || /macintosh|mac os x/i.test(ua) ? 'mac' : 'win';
       }
-      document.documentElement.dataset.os = os;
+      d.dataset.os = os;
+      var t = null;
+      try { t = localStorage.getItem('kpn-theme'); } catch (e) {}
+      if (t !== 'dark' && t !== 'light') {
+        t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      d.dataset.theme = t;
+      var m = document.querySelector('meta[name="theme-color"]');
+      if (m) m.setAttribute('content', t === 'dark' ? '#000000' : '#ffffff');
     })();
   </script>
-  <script src="language.js" defer></script>
-  <script src="site.js" defer></script>
+  <script src="language.js?v=20261230e" defer></script>
+  <script src="site.js?v=20261230e" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -191,6 +200,10 @@
         <a href="https://keypresser.onepeak.cn/">经典版官网</a>
       </div>
       <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换深色/浅色模式" title="切换深色/浅色模式" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2.5v2.2M12 19.3v2.2M4.93 4.93l1.56 1.56M17.51 17.51l1.56 1.56M2.5 12h2.2M19.3 12h2.2M4.93 19.07l1.56-1.56M17.51 6.49l1.56-1.56"/></svg>
+        </button>
         <a class="language-switch" href="en.html" lang="en" hreflang="en">English</a>
         <a class="nav-cta" href="#download">下载</a>
         <button class="nav-menu-btn" id="nav-menu-btn" type="button" aria-label="展开菜单" aria-expanded="false" aria-controls="mobile-drawer">
@@ -372,8 +385,8 @@
       </div>
     </section>
 
-    <!-- AI Agent Contrast Band (#0A0A0C) -->
-    <section class="section band-dark" id="agent">
+    <!-- AI Agent (#FFFFFF) -->
+    <section class="section band-light" id="agent">
       <div class="container">
         <div class="section-head reveal">
           <span class="section-label">AI Agent 原生支持</span>
@@ -450,8 +463,8 @@ test_key({ key: "Ctrl+S" }) → ok</pre>
       </div>
     </section>
 
-    <!-- 5-Step Workflow (#FFFFFF) -->
-    <section class="section band-light" id="workflow">
+    <!-- 5-Step Workflow (#F5F5F7) -->
+    <section class="section band-gray" id="workflow">
       <div class="container">
         <div class="section-head reveal">
           <span class="section-label">快速上手</span>
@@ -512,8 +525,8 @@ test_key({ key: "Ctrl+S" }) → ok</pre>
       </div>
     </section>
 
-    <!-- Comparison (#F5F5F7) -->
-    <section class="section band-gray" id="compare">
+    <!-- Comparison (#FFFFFF) -->
+    <section class="section band-light" id="compare">
       <div class="container">
         <div class="section-head reveal">
           <span class="section-label">版本对比</span>
@@ -571,8 +584,8 @@ test_key({ key: "Ctrl+S" }) → ok</pre>
       </div>
     </section>
 
-    <!-- FAQ (#FFFFFF) -->
-    <section class="section band-light" id="faq">
+    <!-- FAQ (#F5F5F7) -->
+    <section class="section band-gray" id="faq">
       <div class="container">
         <div class="section-head reveal">
           <span class="section-label">常见问题</span>
