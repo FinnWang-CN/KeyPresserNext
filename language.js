@@ -1,11 +1,21 @@
 document.addEventListener('DOMContentLoaded', () => {
-    const switcher = document.querySelector('.language-switch');
-    if (!switcher) return;
+  const switcher = document.querySelector('.language-switch');
+  if (!switcher) return;
 
-    const syncHash = () => {
-        const isEnglishGallery = location.hash === '#screenshots' && switcher.hreflang === 'zh-CN';
-        switcher.hash = isEnglishGallery ? '#download' : location.hash;
-    };
-    syncHash();
-    window.addEventListener('hashchange', syncHash);
+  const allowed = new Set([
+    '#download',
+    '#download-mac',
+    '#download-win',
+    '#features',
+    '#agent',
+    '#workflow',
+    '#compare',
+    '#faq'
+  ]);
+
+  const syncHash = () => {
+    switcher.hash = allowed.has(location.hash) ? location.hash : '';
+  };
+  syncHash();
+  window.addEventListener('hashchange', syncHash);
 });
