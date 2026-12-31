@@ -99,7 +99,9 @@
       } else if (key === 'win') {
         showcaseTitle.textContent = 'KeyPresserNext 1.2.7 — Windows';
       } else if (key === 'android') {
-        showcaseTitle.textContent = 'KeyPresserNext for Android 0.2.0';
+        showcaseTitle.textContent = isEnglish
+          ? 'KeyPresserNext for Android 0.2.0 (Beta)'
+          : 'KeyPresserNext for Android 0.2.0（内测中）';
       } else if (key === 'hotkeys') {
         showcaseTitle.textContent = 'Hotkey Settings';
       } else {

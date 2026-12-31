@@ -47,7 +47,7 @@ KeyPresserNext (`v1.2.7`) is a desktop automation action editor by FinnSoft / Fi
 - First-launch Gatekeeper fix (ad-hoc signed build): `xattr -cr /Applications/KeyPresserNext.app && open /Applications/KeyPresserNext.app`
 - Auto-update: Checks `https://keypresser.onepeak.cn/version-next.json` (with GitCode/GitHub API fallback), verifies **SHA-256**, mounts `.dmg`, atomically swaps `/Applications/KeyPresserNext.app`, and relaunches when installed in a writable directory.
 
-### Android 8.0+ (v0.2.0, arm64-v8a)
+### Android 8.0+ (v0.2.0 Beta / 内测中, arm64-v8a)
 - Root-free `AccessibilityService` automation engine with floating pill, frosted-dark mini-editor, draggable numbered anchors, full-screen crosshair point picker, and drag-to-crop region selector.
 - Dual-mode action recording: **Gesture pass-through** (records tap, long-press, swipe duration & real inter-step intervals and replays underneath) and **Accessibility event** (zero-mask `find_node` + text input listener).
 - Vision & OCR: 3-algorithm image matching (Classic / Multiscale / Features) + bundled offline ML Kit Chinese/English OCR (works on pure AOSP with zero GMS).
