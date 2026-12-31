@@ -1,12 +1,12 @@
 # KeyPresserNext
 
-> KeyPresserNext (v1.2.7) is a next-generation desktop automation action editor for Windows 10/11 (64-bit) and macOS 12.3+ (Apple Silicon). It unifies keyboard, mouse, image matching, and OCR text recognition (built-in Apple Vision OCR on macOS) in one editable list, with sequential/independent execution and native MCP / DeepSeek Harness AI agent control. KeyPresserNext 是面向 Windows 与 macOS 的新一代统一动作行编辑器，支持键鼠录制编辑、识图与 OCR 找文字及 MCP / DeepSeek Harness 智能体操控。
+> KeyPresserNext (v1.2.7 desktop / v0.2.0 Android) is a cross-platform automation action editor for Windows 10/11 (64-bit), macOS 12.3+ (Apple Silicon), and Android 8.0+ (root-free Accessibility). It unifies keyboard, mouse, touch, image matching, and offline OCR in one editable list, with floating overlays, dual-mode Android recording, built-in MCP / DeepSeek Harness control, and synced cross-platform membership.
 
 ## Product & Downloads / 产品与下载
 
-- [KeyPresserNext 中文官网](https://keypressernext.onepeak.cn/): v1.2.7 下载、功能特性、AI Agent 接入、对比与常见问题。
-- [KeyPresserNext English site](https://keypressernext.onepeak.cn/en.html): v1.2.7 downloads, unified editor features, MCP/DSH setup, and FAQ.
-- [GitHub Releases (EN & SHA-256)](https://github.com/FinnWang-CN/KeyPresserNext/releases/tag/KeyPresserNext1.2.7): Official Windows (`.exe`) and macOS Apple Silicon (`.dmg`) installers.
+- [KeyPresserNext 中文官网](https://keypressernext.onepeak.cn/): Windows / macOS v1.2.7 与 Android v0.2.0 下载、功能特性、AI Agent 接入与常见问题。
+- [KeyPresserNext English site](https://keypressernext.onepeak.cn/en.html): Windows / macOS v1.2.7 & Android v0.2.0 downloads, features, MCP/DSH setup, and FAQ.
+- [GitHub Releases (EN & SHA-256)](https://github.com/FinnWang-CN/KeyPresserNext/releases/tag/KeyPresserNext1.2.7): Official Windows (`.exe`), macOS Apple Silicon (`.dmg`), and Android (`.apk`) packages.
 - [GitCode Releases (中文主线路)](https://gitcode.com/FinnWang/Keypressernext/releases/KeyPresserNext1.2.7): Fast mirror for China.
 - [Full product reference / 详细说明](https://keypressernext.onepeak.cn/llms-full.txt): Action modes, macOS permissions, OCR, MCP/DSH setup, comparison table, and Q&A.
 

@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>KeyPresserNext 下载｜Windows &amp; macOS 键鼠自动化行编辑器与 MCP</title>
-  <meta name="description" content="下载 KeyPresserNext v1.2.7（支持 Windows 10/11 与 macOS Apple Silicon）。在统一动作编辑器中录制、修改和回放键鼠、识图与 OCR 找文字操作，支持顺序/独立运行及 MCP / DeepSeek Harness 智能体操控，新用户免注册试用 15 天。">
+  <title>KeyPresserNext 下载｜Windows、macOS &amp; Android 自动化工具与 MCP</title>
+  <meta name="description" content="下载 KeyPresserNext（Windows / macOS v1.2.7 + Android v0.2.0）。在统一动作编辑器中录制、修改和回放键鼠、触控、识图与 OCR 找文字操作，支持悬浮小窗、双模式录制、MCP / DeepSeek Harness 智能体操控与跨平台账号互通，新用户免注册试用 15 天。">
   <meta name="author" content="KeyPresserNext">
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
   <meta name="theme-color" content="#ffffff">
@@ -33,16 +33,16 @@
   <link rel="apple-touch-icon" href="keypresser-next-logo.png">
   <link rel="alternate" type="text/plain" href="https://keypressernext.onepeak.cn/llms.txt" title="LLM summary">
   <link rel="alternate" type="text/plain" href="https://keypressernext.onepeak.cn/llms-full.txt" title="LLM full reference">
-  <link rel="stylesheet" href="styles.css?v=20261230f">
+  <link rel="stylesheet" href="styles.css?v=20261231a">
   <script>
     (function () {
       var d = document.documentElement;
       var h = location.hash;
-      var os = h === '#download-mac' ? 'mac' : h === '#download-win' ? 'win' : null;
+      var os = h === '#download-mac' ? 'mac' : h === '#download-android' ? 'android' : h === '#download-win' ? 'win' : null;
       if (!os) {
         var p = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || '';
         var ua = navigator.userAgent || '';
-        os = /mac/i.test(p) || /macintosh|mac os x/i.test(ua) ? 'mac' : 'win';
+        os = /android/i.test(ua) ? 'android' : (/mac/i.test(p) || /macintosh|mac os x/i.test(ua) ? 'mac' : 'win');
       }
       d.dataset.os = os;
       var t = null;
@@ -55,8 +55,8 @@
       if (m) m.setAttribute('content', t === 'dark' ? '#000000' : '#ffffff');
     })();
   </script>
-  <script src="language.js?v=20261230f" defer></script>
-  <script src="site.js?v=20261230f" defer></script>
+  <script src="language.js?v=20261231a" defer></script>
+  <script src="site.js?v=20261231a" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -128,6 +128,7 @@
       "significantLink": [
         "https://gitcode.com/FinnWang/Keypressernext/releases/download/KeyPresserNext1.2.7/KeyPresserNext-1.2.7-setup.exe",
         "https://gitcode.com/FinnWang/Keypressernext/releases/download/KeyPresserNext1.2.7/KeyPresserNext-1.2.7-mac.dmg",
+        "https://gitcode.com/FinnWang/Keypressernext/releases/download/KeyPresserNext1.2.7/KeyPresserNext-0.2.0-android.apk",
         "https://www.bilibili.com/video/BV1tk8c6tEES/",
         "https://keypresser.onepeak.cn/"
       ]
@@ -154,8 +155,8 @@
       ],
       "applicationCategory": "UtilitiesApplication",
       "applicationSubCategory": "Automation",
-      "operatingSystem": "Windows 10, Windows 11, macOS 12.3+",
-      "softwareRequirements": "Windows 10/11 (64-bit) 或 macOS 12.3+ (Apple Silicon)",
+      "operatingSystem": "Windows 10, Windows 11, macOS 12.3+, Android 8.0+",
+      "softwareRequirements": "Windows 10/11 (64-bit)、macOS 12.3+ (Apple Silicon) 或 Android 8.0+ (arm64-v8a)",
       "softwareVersion": "1.2.7",
       "inLanguage": [
         "zh-CN",
@@ -171,7 +172,9 @@
         "录制按下与弹起可分行编辑，支持拖动调序",
         "顺序运行与独立并行一键切换",
         "Windows NextCore 引擎与 macOS ScreenCaptureKit / Apple Vision 原生引擎",
+        "Android 8.0+ 免 Root 无障碍引擎、悬浮小窗、双模式录制、离线中文 OCR 与手机内置 MCP",
         "MCP 与 DeepSeek Harness (DSH) 智能体操控",
+        "PC / Mac / Android 跨平台账号会员互通",
         "SHA-256 校验自动更新（Windows .exe / macOS .dmg）",
         "简体中文与 English 双语界面及离线帮助",
         "新安装免注册试用 15 天"
@@ -371,7 +374,7 @@
     <!-- Hero (#FFFFFF) -->
     <header class="hero">
       <div class="container">
-        <p class="hero-eyebrow">全新 v1.2.7 · 现已支持 Windows &amp; macOS</p>
+        <p class="hero-eyebrow">全新 v1.2.7 · Android v0.2.0 上线 · Windows / macOS / Android</p>
         <h1 class="hero-title">录得下，改得动，<span class="accent">跑得稳。</span></h1>
         <p class="hero-sub">KeyPresserNext · 桌面自动化行编辑器</p>
         <p class="hero-lead">
@@ -389,6 +392,10 @@
             <button type="button" class="os-tab" role="tab" aria-selected="false" data-os-tab="mac">
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z"/></svg>
               <span>macOS</span>
+            </button>
+            <button type="button" class="os-tab" role="tab" aria-selected="false" data-os-tab="android">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85a.637.637 0 00-.83.22l-1.88 3.24a11.463 11.463 0 00-8.94 0L5.65 5.67a.643.643 0 00-.87-.2c-.28.18-.37.54-.22.83L6.4 9.48A10.78 10.78 0 001 18h22a10.78 10.78 0 00-5.4-8.52zM7 15.25a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5zm10 0a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5z"/></svg>
+              <span>Android</span>
             </button>
           </div>
 
@@ -418,6 +425,20 @@
               <button type="button" class="copy-btn" data-copy="xattr -cr /Applications/KeyPresserNext.app &amp;&amp; open /Applications/KeyPresserNext.app">复制</button>
             </div>
           </div>
+
+          <div class="os-panel" role="tabpanel" data-os-panel="android" hidden>
+            <div class="dl-buttons">
+              <a class="btn btn-primary" href="https://gitcode.com/FinnWang/Keypressernext/releases/download/KeyPresserNext1.2.7/KeyPresserNext-0.2.0-android.apk" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11m0 0l-4.5-4.5M12 14l4.5-4.5"/><path d="M4 17.5V19a2 2 0 002 2h12a2 2 0 002-2v-1.5"/></svg>
+                <span>下载 Android 版 0.2.0 (.apk)</span>
+              </a>
+              <a class="btn btn-secondary" href="https://github.com/FinnWang-CN/KeyPresserNext/releases/download/KeyPresserNext1.2.7/KeyPresserNext-0.2.0-android.apk" target="_blank" rel="noopener noreferrer">GitHub 备用下载</a>
+            </div>
+            <p class="dl-meta"><strong>Android 8.0+ · 免 Root 无障碍</strong> · 悬浮小窗 · 双模式录制 · 3 算法识图 · 离线中文 OCR · 内置 MCP · 账号互通</p>
+            <div class="dl-note">
+              <span>侧载安装若无障碍按钮置灰（OriginOS / Android 13+）：进入「应用信息」→ 右上角允许「受限设置」。</span>
+            </div>
+          </div>
         </div>
 
         <!-- Product Showcase Stage (#F5F5F7 framing dark app) -->
@@ -435,6 +456,9 @@
               <div class="showcase-panel" role="tabpanel" data-shot-panel="win" hidden>
                 <img src="keypresser-next-preview.png" alt="KeyPresserNext Windows 主界面：窗口绑定、动作行列表、运行参数与日志" width="782" height="822" loading="lazy" data-zoom>
               </div>
+              <div class="showcase-panel" role="tabpanel" data-shot-panel="android" hidden>
+                <img src="android-preview-zh.png" alt="KeyPresserNext Android 0.2.0 界面：紧凑动作流、悬浮小窗与锚点、深色 OLED 与账号互通" width="1840" height="1160" loading="lazy" data-zoom>
+              </div>
               <div class="showcase-panel" role="tabpanel" data-shot-panel="agent" hidden>
                 <img src="keypresser-next-promo-1.2.1.png" alt="KeyPresserNext 支持 DeepSeek Harness、Cursor、Claude Code、Codex、Trae、CodeBuddy 等 Agent 联用" width="2820" height="1200" loading="lazy" data-zoom>
               </div>
@@ -443,6 +467,7 @@
             <div class="showcase-tabs" role="tablist" aria-label="界面预览切换">
               <button type="button" class="showcase-tab active" role="tab" aria-selected="true" data-shot-tab="mac" data-caption="点击放大 · macOS 原生界面（ScreenCaptureKit / CGEvent / Apple Vision OCR）">macOS 界面</button>
               <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-shot-tab="win" data-caption="点击放大 · Windows 主界面（窗口绑定、动作行列表、运行前测试与实时日志）">Windows 界面</button>
+              <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-shot-tab="android" data-caption="点击放大 · Android 0.2.0 界面（免 Root 无障碍、悬浮小窗、双模式录制、离线中文 OCR 与账号互通）">Android 界面</button>
               <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-shot-tab="agent" data-caption="点击放大 · 一条通道连接 Cursor、Claude Code、Codex、Trae 与 DeepSeek Harness">MCP &amp; DSH 联用</button>
             </div>
           </div>
@@ -514,7 +539,7 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>
             </div>
             <h3>跨平台原生引擎</h3>
-            <p>Windows 采用 <strong>NextCore</strong>（<code>dx</code> / <code>gdi</code> / 32 位钩子与 16 位色兼容）；macOS 采用原生 <strong>ScreenCaptureKit</strong>、<code>CGEvent</code> 与 <strong>Apple Vision</strong>。开跑前可实测截图与键鼠。</p>
+            <p>Windows 采用 <strong>NextCore</strong>；macOS 采用原生 <strong>ScreenCaptureKit</strong> 与 <strong>Apple Vision</strong>；<strong>Android 0.2.0</strong> 采用免 Root 无障碍引擎，内置悬浮小窗、可视化锚点、双模式录制、3 算法识图、离线中文 OCR 与手机 MCP 服务，账号会员三端互通。</p>
           </article>
 
           <article class="bento-card reveal">
@@ -661,6 +686,12 @@ test_key({ key: "Ctrl+S" }) → ok</pre>
             <p><strong>键鼠注入：</strong><code>cgevent</code>（全局）或 <code>cgevent.pid</code>（按进程投递）</p>
             <p><strong>必需权限：</strong>辅助功能（新版 macOS 称设备控制和数据访问）、屏幕录制（录屏与系统录音）与输入监控，应用内横幅可一键直达设置。</p>
           </div>
+          <div class="trouble-card">
+            <h3>Android 0.2.0 权限与亮点</h3>
+            <p><strong>核心能力：</strong>悬浮浮球/小窗、手势透传 &amp; 控件双模式录制、十字准星取点、拖动框图识图（经典/抗缩放/特征）</p>
+            <p><strong>离线 OCR：</strong>内置 ML Kit 中文模型，纯 AOSP 无 GMS 手机可直接离线识别中英文</p>
+            <p><strong>权限引导：</strong>开启无障碍 + 悬浮窗即可运行；vivo / OriginOS 若侧载置灰，可在设置页直达应用详情允许「受限设置」。</p>
+          </div>
         </div>
         <div class="callout reveal">
           <strong>命令行快速启动：</strong>支持 <code>KeyPresserNext "foo.kpn" --autorun</code>（若该配置已打开则自动转发至已有窗口）。接入 MCP / DSH 后，排错切模式也可以直接交给 AI。
@@ -689,7 +720,7 @@ test_key({ key: "Ctrl+S" }) → ok</pre>
               <tr>
                 <td>支持平台</td>
                 <td>Windows + macOS 12.3+ (Apple Silicon)</td>
-                <td>Windows 10/11 + macOS 12.3+ (Apple Silicon)</td>
+                <td>Windows 10/11 + macOS 12.3+ + Android 8.0+</td>
               </tr>
               <tr>
                 <td>产品形态</td>
@@ -744,6 +775,10 @@ test_key({ key: "Ctrl+S" }) → ok</pre>
             <div class="faq-a">当前提供 <strong>macOS 12.3+ Apple Silicon（M 系列芯片）</strong>安装包。使用前需开启三项系统权限：<strong>辅助功能</strong>（新版 macOS 中称「设备控制和数据访问」）、<strong>屏幕录制</strong>（新版 macOS 中称「录屏与系统录音」）和<strong>输入监控</strong>。应用顶部横幅支持一键打开对应系统设置。若首次打开被 Gatekeeper 拦截（或图标显示为灰色），可在终端执行 <code>xattr -cr /Applications/KeyPresserNext.app &amp;&amp; open /Applications/KeyPresserNext.app</code> 一步解除拦截并启动。</div>
           </details>
           <details>
+            <summary>Android 版 0.2.0 支持哪些功能？和桌面版账号互通吗？</summary>
+            <div class="faq-a">Android 版支持 <strong>Android 8.0+ 免 Root 无障碍引擎</strong>，内置悬浮浮球与小窗编辑器、可拖动锚点、十字准星取点、拖动框图（经典 / 抗缩放 / 特征三算法）、离线中文 OCR（无需谷歌服务框架）、<strong>手势透传 + 控件监听双模式录制</strong>，以及手机端内置 MCP 服务（默认 <code>127.0.0.1:19876/mcp</code>）。支持网页登录与邮箱登录，<strong>与 Windows / macOS 账号会员完全互通</strong>（最多 3 台设备同时在线，新安装免登录试用 15 天）。</div>
+          </details>
+          <details>
             <summary>试用期多久？如何更新到新版？</summary>
             <div class="faq-a">新安装免注册试用 <strong>15 天</strong>，试用结束后继续使用需要会员授权。应用内置自动更新（优先读取官网清单，失败自动回退 GitCode / GitHub Releases API），Windows 下载 <code>.exe</code>、macOS 下载 <code>.dmg</code> 并校验 SHA-256；macOS 位于可写目录时支持自动解压、校验签名、原地替换并重启。</div>
           </details>
@@ -776,10 +811,11 @@ test_key({ key: "Ctrl+S" }) → ok</pre>
       <div class="container">
         <div class="cta-card reveal">
           <h2>立即开始使用 KeyPresserNext。</h2>
-          <p>v1.2.7 · Windows &amp; macOS 双平台 · 15 天免注册试用 · QQ 交流群 901882848</p>
+          <p>Windows / macOS v1.2.7 · Android v0.2.0 · 15 天免注册试用 · QQ 交流群 901882848</p>
           <div class="cta-actions">
             <a class="btn btn-primary" data-cta-os="win" href="#download-win">下载 Windows 版</a>
             <a class="btn btn-secondary" data-cta-os="mac" href="#download-mac">下载 macOS 版</a>
+            <a class="btn btn-secondary" data-cta-os="android" href="#download-android">下载 Android 版</a>
             <a class="btn btn-ghost" href="https://keypresser.onepeak.cn/#download">前往经典版 KeyPresser</a>
           </div>
         </div>

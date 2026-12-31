@@ -98,6 +98,8 @@
         showcaseTitle.textContent = 'KeyPresserNext 1.2.7 — macOS';
       } else if (key === 'win') {
         showcaseTitle.textContent = 'KeyPresserNext 1.2.7 — Windows';
+      } else if (key === 'android') {
+        showcaseTitle.textContent = 'KeyPresserNext for Android 0.2.0';
       } else if (key === 'hotkeys') {
         showcaseTitle.textContent = 'Hotkey Settings';
       } else {
@@ -108,7 +110,7 @@
 
   // 1. OS-aware Download Dock + synchronized showcase & CTA priority
   const activateOs = (os, syncShowcase = true) => {
-    const target = os === 'mac' ? 'mac' : 'win';
+    const target = os === 'mac' ? 'mac' : os === 'android' ? 'android' : 'win';
     document.documentElement.dataset.os = target;
     document.documentElement.classList.add('os-ready');
 
@@ -135,12 +137,14 @@
 
   const detectOs = () => {
     if (location.hash === '#download-mac') return 'mac';
+    if (location.hash === '#download-android') return 'android';
     if (location.hash === '#download-win') return 'win';
-    if (document.documentElement.dataset.os === 'mac' || document.documentElement.dataset.os === 'win') {
+    if (document.documentElement.dataset.os === 'mac' || document.documentElement.dataset.os === 'win' || document.documentElement.dataset.os === 'android') {
       return document.documentElement.dataset.os;
     }
     const platform = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || '';
     const ua = navigator.userAgent || '';
+    if (/android/i.test(ua)) return 'android';
     if (/mac/i.test(platform) || /macintosh|mac os x/i.test(ua)) return 'mac';
     return 'win';
   };
@@ -152,6 +156,7 @@
     });
     window.addEventListener('hashchange', () => {
       if (location.hash === '#download-mac') activateOs('mac', true);
+      if (location.hash === '#download-android') activateOs('android', true);
       if (location.hash === '#download-win') activateOs('win', true);
     });
   }
