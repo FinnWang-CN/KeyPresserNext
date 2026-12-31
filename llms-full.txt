@@ -1,0 +1,85 @@
+# KeyPresserNext Product Reference
+
+Updated: 2026-12-31
+
+KeyPresserNext (`v1.2.7`) is a desktop automation action editor by FinnSoft / Finn Wang ("Record, edit, and run reliably" / "录得下，改得动，跑得稳"). It supports **Windows 10/11 (64-bit)** and **macOS 12.3+ (Apple Silicon / arm64)** with English and Simplified Chinese interfaces, plus dedicated bilingual offline help guides (`F1`).
+
+## Official Links
+
+- Chinese site: https://keypressernext.onepeak.cn/
+- English site: https://keypressernext.onepeak.cn/en.html
+- GitHub Releases: https://github.com/FinnWang-CN/KeyPresserNext/releases/tag/KeyPresserNext1.2.7
+- GitCode Releases: https://gitcode.com/FinnWang/Keypressernext/releases/KeyPresserNext1.2.7
+- Demo video (DeepSeek Harness): https://www.bilibili.com/video/BV1tk8c6tEES/
+- Support email: finnsoft@qq.com (QQ group: 901882848)
+
+## Action List, Vision & Execution Modes
+
+- **Unified workflow format**: `.kpn` project file plus companion `xxx.assets` folder for image templates.
+- **Action types**: Keyboard (single keys, combos, separate down/up, Hold in Independent mode) and Mouse (left/right/middle click, double-click, wheel up/down, coordinates, image match, OCR text search).
+- **Image matching algorithms**:
+  - **Classic**: Fastest when template and window match 1:1.
+  - **Multiscale**: Handles resized windows and differing DPI / Retina scaling.
+  - **Features**: Handles complex icons with slight distortion.
+- **OCR Find Text**:
+  - **macOS**: Built-in **Apple Vision OCR** (`VNRecognizeTextRequest`), supporting `zh-Hans`, `zh-Hant`, and `en-US` with Retina logical coordinates—zero separate OCR download required.
+  - **Windows**: Optional OCR component installed separately when using Find Text.
+- **Execution modes**: **Sequential** (runs enabled rows top-to-bottom; supports down/up actions) and **Independent** (each row runs on its own timer; enables key Hold).
+- **Default shortcuts**: `F8` to record, `F9` to start/stop replay, `F1` to open offline user guide, `Ctrl+Z` / `Ctrl+Y` for undo/redo (all customizable).
+
+## Platform-Specific Details
+
+### Windows 10 / 11 (64-bit)
+- Engine: **NextCore**.
+- Recommended starting modes: Capture `normal.auto`, Mouse/Keyboard `windows`, Bind `mode 0`.
+- Troubleshooting: Switch input to `dx` or enable Keep on Top with `normal`; try `gdi` for standard windows or `dx` for fullscreen/games. Enable 16-bit color compatibility in Settings for legacy apps.
+- Auto-update: Downloads `.exe`, verifies SHA-256 checksum.
+
+### macOS 12.3+ (Apple Silicon / arm64)
+- Capture mode: `sck` (**ScreenCaptureKit**, supports background/partially occluded windows).
+- Input modes: `cgevent` (default foreground HID via `CGEventPost`) and `cgevent.pid` (process-targeted background attempt via `CGEventPostToPid`).
+- Coordinates: Automatic HiDPI / Retina logical point (pt) conversion across Pick Point, captures, and Vision OCR.
+- Cross-platform `.kpn` compatibility: Windows mode names automatically adapt to `sck` and `cgevent` when opened on macOS.
+- Three required macOS TCC permissions (guided in-app via banner and `Settings → 检查 macOS 权限…`):
+  1. **Accessibility** (Device Control & Data Access on recent macOS): input simulation, Pick Point, global hotkeys.
+  2. **Screen Recording** (Screen & System Audio Recording): `sck` capture, image match, Apple Vision OCR (requires app relaunch).
+  3. **Input Monitoring**: `F8` recording and global hotkey listening.
+- First-launch Gatekeeper fix (ad-hoc signed build): `xattr -cr /Applications/KeyPresserNext.app && open /Applications/KeyPresserNext.app`
+- Auto-update: Checks `https://keypresser.onepeak.cn/version-next.json` (with GitCode/GitHub API fallback), verifies **SHA-256**, mounts `.dmg`, atomically swaps `/Applications/KeyPresserNext.app`, and relaunches when installed in a writable directory.
+
+## AI Agent Integration (MCP & DeepSeek Harness)
+
+KeyPresserNext exposes a loopback-only (`127.0.0.1`) IPC control channel:
+- macOS IPC directory: `~/Library/Application Support/FinnSoft/KeyPresserNext/ipc/<pid>.json`
+- Windows IPC directory: `%AppData%\FinnSoft\KeyPresserNext\ipc\<pid>.json`
+- CLI autorun: `KeyPresserNext "workflow.kpn" --autorun` (forwards to existing window if already open).
+
+### MCP (Cursor, Claude Code, Codex, Trae, CodeBuddy)
+- Requires **Node.js ≥ 18** running under the same OS user as KeyPresserNext.
+- In-app setup: **Help → Copy MCP configuration** (copies ready-to-paste prompt + JSON with local `server.js` and `KEYPRESSERNEXT_EXE`).
+- Server & tool name: `keypressernext`. Start with `action=help` or `action=docs`.
+
+### DeepSeek Harness (DSH)
+- In-app setup: **Help → Install DSH plugin and restart** (installs `dsh-keypressernext` into `~/.dsh/profiles/web`).
+- Registers the macOS/Windows offline help guide as skill `keypressernext` and supports `action=docs`.
+
+## Comparison: KeyPresserNext v1.2.7 vs. KeyPresser Professional v6.7.7
+
+| Capability | KeyPresser Professional v6.7.7 | KeyPresserNext v1.2.7 |
+| --- | --- | --- |
+| Platforms | Windows 10/11 + macOS 12.3+ (Apple Silicon) | Windows 10/11 + macOS 12.3+ (Apple Silicon) |
+| Architecture | Eight dedicated module tools | Unified action row editor |
+| Recording | Fixed replay (`F8`/`F9`/`F10`) & KeyMouseGo | Editable down/up rows, drag-to-reorder |
+| Execution | Per-module timers | Sequential / Independent toggle |
+| Vision & OCR | Image modules + Vision OCR in macOS Python scripts | Classic / Multiscale / Features + OCR (built-in Vision on macOS) |
+| Python & Arduino | Yes | No |
+| AI Agent (MCP / DSH) | No | Yes |
+| Project format | Per-module configs | `.kpn` + companion `.assets` folder |
+| Trial | 3-day trial | 15-day no-signup trial |
+
+## Q&A
+
+- **Is KeyPresserNext free to try?** Yes. New installations include a 15-day free trial with no signup required; membership is required afterward.
+- **Does macOS need a separate OCR download?** No. macOS uses built-in Apple Vision OCR (`VNRecognizeTextRequest`) for Chinese and English text search.
+- **How do updates stay safe?** Every `.exe` and `.dmg` download is verified against its SHA-256 checksum before installing.
+- **Does the classic edition remain maintained?** Yes. KeyPresser Professional v6.7.7 continues to receive updates on Windows and macOS at https://keypresser.onepeak.cn/.

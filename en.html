@@ -21,6 +21,9 @@
   <meta property="og:url" content="https://keypressernext.onepeak.cn/en.html">
   <meta property="og:site_name" content="KeyPresserNext">
   <meta property="og:image" content="https://keypressernext.onepeak.cn/editor-en.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
   <meta property="og:image:alt" content="KeyPresserNext action editor in English">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="KeyPresserNext — Windows &amp; macOS Macro Editor with MCP">
@@ -28,8 +31,8 @@
   <meta name="twitter:image" content="https://keypressernext.onepeak.cn/editor-en.png">
   <link rel="icon" href="keypresser-next-logo.png" type="image/png">
   <link rel="apple-touch-icon" href="keypresser-next-logo.png">
-  <link rel="alternate" type="text/plain" href="https://keypresser.onepeak.cn/llms.txt" title="LLM summary">
-  <link rel="alternate" type="text/plain" href="https://keypresser.onepeak.cn/llms-full.txt" title="LLM full summary">
+  <link rel="alternate" type="text/plain" href="https://keypressernext.onepeak.cn/llms.txt" title="LLM summary">
+  <link rel="alternate" type="text/plain" href="https://keypressernext.onepeak.cn/llms-full.txt" title="LLM full reference">
   <link rel="stylesheet" href="styles.css?v=20261230f">
   <script>
     (function () {
@@ -55,92 +58,274 @@
   <script src="language.js?v=20261230f" defer></script>
   <script src="site.js?v=20261230f" defer></script>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://keypresser.onepeak.cn/#organization",
-        "name": "KeyPresser",
-        "url": "https://keypresser.onepeak.cn/",
-        "logo": { "@type": "ImageObject", "url": "https://keypresser.onepeak.cn/logo.png" },
-        "sameAs": ["https://keypresser.onepeak.cn/llms.txt"]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://keypresser.onepeak.cn/#organization",
+      "name": "KeyPresser",
+      "alternateName": [
+        "KeyPresser Professional",
+        "KeyPresserNext"
+      ],
+      "url": "https://keypresser.onepeak.cn/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://keypresser.onepeak.cn/logo.png",
+        "width": 256,
+        "height": 256
       },
-      {
-        "@type": "WebSite",
-        "@id": "https://keypressernext.onepeak.cn/#website",
-        "url": "https://keypressernext.onepeak.cn/",
-        "name": "KeyPresserNext Official Site",
-        "inLanguage": "en",
-        "publisher": { "@id": "https://keypresser.onepeak.cn/#organization" }
-      },
-      {
-        "@type": "WebPage",
-        "@id": "https://keypressernext.onepeak.cn/en.html#webpage",
-        "url": "https://keypressernext.onepeak.cn/en.html",
-        "name": "KeyPresserNext – Windows & macOS Automation Editor",
-        "headline": "Record, edit, and run desktop workflows.",
-        "description": "KeyPresserNext v1.2.7 combines keyboard, mouse, image, and OCR text recognition in one editable action list for Windows and macOS (Apple Silicon), with MCP and DeepSeek Harness support.",
-        "datePublished": "2026-07-21",
-        "dateModified": "2026-12-30",
-        "inLanguage": "en",
-        "isPartOf": { "@id": "https://keypressernext.onepeak.cn/#website" },
-        "mainEntity": { "@id": "https://keypressernext.onepeak.cn/#keypressernext" },
-        "significantLink": [
-          "https://github.com/FinnWang-CN/KeyPresserNext/releases/download/KeyPresserNext1.2.7/KeyPresserNext-1.2.7-setup.exe",
-          "https://github.com/FinnWang-CN/KeyPresserNext/releases/download/KeyPresserNext1.2.7/KeyPresserNext-1.2.7-mac.dmg",
-          "https://www.bilibili.com/video/BV1tk8c6tEES/",
-          "https://keypresser.onepeak.cn/index-en.html"
-        ]
-      },
-      {
-        "@type": "SoftwareApplication",
-        "@id": "https://keypressernext.onepeak.cn/#keypressernext",
-        "name": "KeyPresserNext",
-        "alternateName": ["KeyPresser Next", "KPNext"],
-        "applicationCategory": "UtilitiesApplication",
-        "applicationSubCategory": "Automation",
-        "operatingSystem": "Windows 10, Windows 11, macOS 12.3+",
-        "softwareRequirements": "Windows 10/11 (64-bit) or macOS 12.3+ (Apple Silicon)",
-        "softwareVersion": "1.2.7",
-        "inLanguage": ["en", "zh-CN"],
-        "isAccessibleForFree": true,
-        "slogan": "Record, edit, and run reliably",
-        "featureList": [
-          "Unified editor for keyboard, mouse, image matching, and OCR text actions",
-          "Editable key-down and key-up recordings with drag-to-reorder",
-          "Sequential and independent parallel execution modes",
-          "Native Windows NextCore and macOS ScreenCaptureKit / Apple Vision engines",
-          "MCP and DeepSeek Harness (DSH) agent integration",
-          "SHA-256 verified auto-updates for Windows (.exe) and macOS (.dmg)",
-          "English and Simplified Chinese desktop interface",
-          "Free 15-day trial with no signup required"
-        ],
-        "screenshot": "https://keypressernext.onepeak.cn/editor-en.png",
-        "url": "https://keypressernext.onepeak.cn/en.html",
-        "downloadUrl": "https://github.com/FinnWang-CN/KeyPresserNext/releases/download/KeyPresserNext1.2.7/KeyPresserNext-1.2.7-setup.exe",
-        "image": "https://keypressernext.onepeak.cn/keypresser-next-logo.png",
-        "publisher": { "@id": "https://keypresser.onepeak.cn/#organization" },
-        "offers": {
-          "@type": "Offer",
-          "name": "Download installer (includes a 15-day trial)",
-          "price": "0",
-          "priceCurrency": "CNY",
-          "availability": "https://schema.org/InStock",
-          "url": "https://github.com/FinnWang-CN/KeyPresserNext/releases/download/KeyPresserNext1.2.7/KeyPresserNext-1.2.7-setup.exe"
-        }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://keypressernext.onepeak.cn/en.html#faq",
-        "mainEntity": [
-          { "@type": "Question", "name": "What is KeyPresserNext?", "acceptedAnswer": { "@type": "Answer", "text": "A next-generation desktop automation editor for Windows and macOS that combines keyboard, mouse, image recognition, and OCR text actions in one editable list with MCP and DSH agent control." } },
-          { "@type": "Question", "name": "What are the macOS requirements and permissions?", "acceptedAnswer": { "@type": "Answer", "text": "macOS 12.3+ on Apple Silicon is supported. Grant Accessibility (Device Control and Data Access on macOS 27), Screen Recording, and Input Monitoring via the in-app banner shortcuts." } },
-          { "@type": "Question", "name": "How long is the trial and how do updates work?", "acceptedAnswer": { "@type": "Answer", "text": "New installations include a 15-day trial with no signup. Built-in auto-updates check the official manifest with GitHub/GitCode fallback and verify SHA-256 before installing .exe or .dmg updates." } }
-        ]
+      "sameAs": [
+        "https://github.com/FinnWang-CN/KeyPresserNext",
+        "https://github.com/FinnWang-CN/KeyPresser",
+        "https://gitcode.com/FinnWang/Keypressernext",
+        "https://onepeak.cn/en/",
+        "https://keypressernext.onepeak.cn/llms.txt",
+        "https://keypresser.onepeak.cn/llms.txt"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://keypressernext.onepeak.cn/#website",
+      "url": "https://keypressernext.onepeak.cn/",
+      "name": "KeyPresserNext Official Site",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://keypresser.onepeak.cn/#organization"
       }
-    ]
-  }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://keypressernext.onepeak.cn/en.html#webpage",
+      "url": "https://keypressernext.onepeak.cn/en.html",
+      "name": "KeyPresserNext – Windows & macOS Automation Editor",
+      "headline": "Record, edit, and run desktop workflows.",
+      "description": "KeyPresserNext v1.2.7 combines keyboard, mouse, image, and OCR text recognition in one editable action list for Windows and macOS (Apple Silicon), with MCP and DeepSeek Harness support.",
+      "datePublished": "2026-07-21",
+      "dateModified": "2026-12-31",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://keypressernext.onepeak.cn/#website"
+      },
+      "mainEntity": {
+        "@id": "https://keypressernext.onepeak.cn/#keypressernext"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".hero-lead",
+          ".faq-a",
+          "h1"
+        ]
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://keypressernext.onepeak.cn/editor-en.png",
+        "width": 1200,
+        "height": 675
+      },
+      "significantLink": [
+        "https://github.com/FinnWang-CN/KeyPresserNext/releases/download/KeyPresserNext1.2.7/KeyPresserNext-1.2.7-setup.exe",
+        "https://github.com/FinnWang-CN/KeyPresserNext/releases/download/KeyPresserNext1.2.7/KeyPresserNext-1.2.7-mac.dmg",
+        "https://www.bilibili.com/video/BV1tk8c6tEES/",
+        "https://keypresser.onepeak.cn/index-en.html"
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://keypressernext.onepeak.cn/en.html#demo-video",
+      "name": "KeyPresserNext with DeepSeek Harness demo",
+      "description": "Demonstration of controlling KeyPresserNext through DeepSeek Harness: binding windows, editing action rows, and starting runs.",
+      "uploadDate": "2026-08-20",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1tk8c6tEES",
+      "contentUrl": "https://www.bilibili.com/video/BV1tk8c6tEES/",
+      "thumbnailUrl": "https://keypressernext.onepeak.cn/keypresser-next-promo-1.2.1.png",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://keypressernext.onepeak.cn/#keypressernext",
+      "name": "KeyPresserNext",
+      "alternateName": [
+        "KeyPresser Next",
+        "KPNext"
+      ],
+      "applicationCategory": "UtilitiesApplication",
+      "applicationSubCategory": "Automation",
+      "operatingSystem": "Windows 10, Windows 11, macOS 12.3+",
+      "softwareRequirements": "Windows 10/11 (64-bit) or macOS 12.3+ (Apple Silicon)",
+      "softwareVersion": "1.2.7",
+      "inLanguage": [
+        "en",
+        "zh-CN"
+      ],
+      "isAccessibleForFree": true,
+      "slogan": "Record, edit, and run reliably",
+      "releaseNotes": "https://github.com/FinnWang-CN/KeyPresserNext/releases/tag/KeyPresserNext1.2.7",
+      "softwareHelp": "https://keypressernext.onepeak.cn/en.html#faq",
+      "sameAs": "https://github.com/FinnWang-CN/KeyPresserNext",
+      "featureList": [
+        "Unified editor for keyboard, mouse, image matching, and OCR text actions",
+        "Editable key-down and key-up recordings with drag-to-reorder",
+        "Sequential and independent parallel execution modes",
+        "Native Windows NextCore and macOS ScreenCaptureKit / Apple Vision engines",
+        "MCP and DeepSeek Harness (DSH) agent integration",
+        "SHA-256 verified auto-updates for Windows (.exe) and macOS (.dmg)",
+        "English and Simplified Chinese desktop interface and offline guides",
+        "Free 15-day trial with no signup required"
+      ],
+      "screenshot": [
+        "https://keypressernext.onepeak.cn/mac-preview-en.png",
+        "https://keypressernext.onepeak.cn/editor-en.png"
+      ],
+      "url": "https://keypressernext.onepeak.cn/en.html",
+      "downloadUrl": "https://github.com/FinnWang-CN/KeyPresserNext/releases/download/KeyPresserNext1.2.7/KeyPresserNext-1.2.7-setup.exe",
+      "image": "https://keypressernext.onepeak.cn/keypresser-next-logo.png",
+      "publisher": {
+        "@id": "https://keypresser.onepeak.cn/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "name": "Download installer (includes a 15-day trial)",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://github.com/FinnWang-CN/KeyPresserNext/releases/download/KeyPresserNext1.2.7/KeyPresserNext-1.2.7-setup.exe"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://keypressernext.onepeak.cn/en.html#howto",
+      "name": "Getting started with KeyPresserNext",
+      "description": "From trial or sign-in to binding a window, testing input, recording actions, and running your first .kpn workflow.",
+      "totalTime": "PT10M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Trial or sign in",
+          "text": "Start a 15-day trial with no signup, or sync membership under Account → License / Sign In."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Bind target window",
+          "text": "Click Select Window to bind your target app and use Highlight to confirm."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Test before running",
+          "text": "Run preflight capture, mouse, and keyboard tests before automating."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Record or build",
+          "text": "Press F8 to record, or manually add key, mouse, image, and OCR rows."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Save and run",
+          "text": "Save as .kpn (with companion .assets folder) and press F9 to start or stop."
+        }
+      ],
+      "inLanguage": "en"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://keypressernext.onepeak.cn/en.html#faq",
+      "inLanguage": "en",
+      "url": "https://keypressernext.onepeak.cn/en.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How is KeyPresserNext different from classic KeyPresser?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "KeyPresserNext brings keyboard, mouse, image recognition, and OCR text search into one editable row list, with editable recordings, sequential/independent switching, MCP / DSH agent control, and native macOS support. The classic edition remains available on the KeyPresser site."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What macOS versions and permissions are required?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "macOS 12.3+ on Apple Silicon is currently supported. Grant Accessibility (Device Control & Data Access on recent macOS), Screen Recording, and Input Monitoring using the one-click banner inside the app. If Gatekeeper flags the first launch (or the app icon looks grayed out), run xattr -cr /Applications/KeyPresserNext.app && open /Applications/KeyPresserNext.app in Terminal to clear quarantine and launch it in one step."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long is the trial, and how do auto-updates work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "New installs include a 15-day trial with no signup. Built-in updates check the official manifest with GitHub / GitCode API fallback and verify SHA-256 checksums for Windows .exe and macOS .dmg packages. Writable macOS bundles update in place and relaunch automatically."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I connect MCP in Cursor, Claude Code, Codex, or Trae?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Install Node.js, click Help → Copy MCP Configuration, and paste it into your agent or merge it into mcp.json. On Windows, run both under the same user account. The tool name is keypressernext."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I connect DeepSeek Harness?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Choose Help → Install DSH Plugin and Restart to control KeyPresserNext from your local DeepSeek Harness agent."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Nothing happens when I press Start, or input fails. What should I check?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Confirm a window is bound, your license is active, and at least one action row is enabled. On Windows, try dx / normal or Always on Top and test screenshots first. On macOS, confirm all three system permissions are enabled. If connected to MCP or DSH, ask your agent to diagnose and switch modes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Antivirus false positives on Windows?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Input hooks can trigger false positives. Restore KeyPresserNext.exe and NextCore.dll from quarantine and add the installation folder to your antivirus exclusions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Conflicts with legacy 16-bit color apps?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Enable 16-bit color compatibility in Settings and restart the app."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://keypressernext.onepeak.cn/en.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "KeyPresser",
+          "item": "https://keypresser.onepeak.cn/index-en.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "KeyPresserNext",
+          "item": "https://keypressernext.onepeak.cn/en.html"
+        }
+      ]
+    }
+  ]
+}
   </script>
 </head>
 <body>
@@ -474,7 +659,7 @@ test_key({ key: "Ctrl+S" }) → ok</pre>
             <h3>macOS permissions &amp; modes</h3>
             <p><strong>Capture / OCR:</strong> Native <code>sck</code> (ScreenCaptureKit) + Apple Vision OCR</p>
             <p><strong>Input:</strong> <code>cgevent</code> (global) or <code>cgevent.pid</code> (targeted PID)</p>
-            <p><strong>Permissions:</strong> Accessibility (Device Control &amp; Data Access on macOS 27), Screen Recording, and Input Monitoring—one-click buttons appear in the top banner.</p>
+            <p><strong>Permissions:</strong> Accessibility (Device Control &amp; Data Access on recent macOS), Screen Recording, and Input Monitoring—one-click buttons appear in the top banner.</p>
           </div>
         </div>
         <div class="callout reveal">
@@ -503,7 +688,7 @@ test_key({ key: "Ctrl+S" }) → ok</pre>
             <tbody>
               <tr>
                 <td>Platforms</td>
-                <td>Windows</td>
+                <td>Windows + macOS 12.3+ (Apple Silicon)</td>
                 <td>Windows 10/11 + macOS 12.3+ (Apple Silicon)</td>
               </tr>
               <tr>
@@ -523,8 +708,8 @@ test_key({ key: "Ctrl+S" }) → ok</pre>
               </tr>
               <tr>
                 <td>Vision &amp; OCR</td>
-                <td>Image matching modules</td>
-                <td>Template / multiscale / feature matching + OCR</td>
+                <td>Image modules (Vision OCR in macOS scripts)</td>
+                <td>Classic / multiscale / feature + OCR (built-in Vision on macOS)</td>
               </tr>
               <tr>
                 <td>AI Agent</td>
@@ -556,7 +741,7 @@ test_key({ key: "Ctrl+S" }) → ok</pre>
           </details>
           <details>
             <summary>What macOS versions and permissions are required?</summary>
-            <div class="faq-a"><strong>macOS 12.3+ on Apple Silicon</strong> is currently supported. Grant <strong>Accessibility</strong> (Device Control &amp; Data Access on macOS 27), <strong>Screen Recording</strong>, and <strong>Input Monitoring</strong> using the one-click banner inside the app. If Gatekeeper flags the first launch (or the app icon looks grayed out), run <code>xattr -cr /Applications/KeyPresserNext.app &amp;&amp; open /Applications/KeyPresserNext.app</code> in Terminal to clear quarantine and launch it in one step.</div>
+            <div class="faq-a"><strong>macOS 12.3+ on Apple Silicon</strong> is currently supported. Grant <strong>Accessibility</strong> (Device Control &amp; Data Access on recent macOS), <strong>Screen Recording</strong>, and <strong>Input Monitoring</strong> using the one-click banner inside the app. If Gatekeeper flags the first launch (or the app icon looks grayed out), run <code>xattr -cr /Applications/KeyPresserNext.app &amp;&amp; open /Applications/KeyPresserNext.app</code> in Terminal to clear quarantine and launch it in one step.</div>
           </details>
           <details>
             <summary>How long is the trial, and how do auto-updates work?</summary>
@@ -610,6 +795,7 @@ test_key({ key: "Ctrl+S" }) → ok</pre>
         <a href="https://gitcode.com/FinnWang/Keypressernext/releases" target="_blank" rel="noopener noreferrer">GitCode Releases</a>
         <a href="https://www.bilibili.com/video/BV1tk8c6tEES/" target="_blank" rel="noopener noreferrer">Demo Video</a>
         <a href="#faq">FAQ</a>
+        <a href="llms.txt">llms.txt</a>
         <a href="mailto:finnsoft@qq.com">finnsoft@qq.com</a>
       </div>
       <p class="footer-copy">© 2026 KeyPresserNext · keypressernext.onepeak.cn · Press F1 inside the app for full help</p>

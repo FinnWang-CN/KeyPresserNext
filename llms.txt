@@ -1,0 +1,24 @@
+# KeyPresserNext
+
+> KeyPresserNext (v1.2.7) is a next-generation desktop automation action editor for Windows 10/11 (64-bit) and macOS 12.3+ (Apple Silicon). It unifies keyboard, mouse, image matching, and OCR text recognition (built-in Apple Vision OCR on macOS) in one editable list, with sequential/independent execution and native MCP / DeepSeek Harness AI agent control. KeyPresserNext 是面向 Windows 与 macOS 的新一代统一动作行编辑器，支持键鼠录制编辑、识图与 OCR 找文字及 MCP / DeepSeek Harness 智能体操控。
+
+## Product & Downloads / 产品与下载
+
+- [KeyPresserNext 中文官网](https://keypressernext.onepeak.cn/): v1.2.7 下载、功能特性、AI Agent 接入、对比与常见问题。
+- [KeyPresserNext English site](https://keypressernext.onepeak.cn/en.html): v1.2.7 downloads, unified editor features, MCP/DSH setup, and FAQ.
+- [GitHub Releases (EN & SHA-256)](https://github.com/FinnWang-CN/KeyPresserNext/releases/tag/KeyPresserNext1.2.7): Official Windows (`.exe`) and macOS Apple Silicon (`.dmg`) installers.
+- [GitCode Releases (中文主线路)](https://gitcode.com/FinnWang/Keypressernext/releases/KeyPresserNext1.2.7): Fast mirror for China.
+- [Full product reference / 详细说明](https://keypressernext.onepeak.cn/llms-full.txt): Action modes, macOS permissions, OCR, MCP/DSH setup, comparison table, and Q&A.
+
+## Key Capabilities / 核心能力
+
+- **Unified `.kpn` action editor**: Keyboard, mouse, image matching (Classic / Multiscale / Features), and OCR Find Text in one list; drag-to-reorder, undo/redo, CSV bulk import, companion `.assets` folder.
+- **Native engines**: Windows `NextCore` (`normal.auto`, `dx`, `gdi`, 16-bit color compat); macOS `ScreenCaptureKit` (`sck`), `CGEvent` / `CGEventPostToPid`, and **built-in Apple Vision OCR** (`VNRecognizeTextRequest`, zero extra OCR install).
+- **AI Agent native**: MCP server `keypressernext` (Cursor, Claude Code, Codex, Trae, CodeBuddy) and DeepSeek Harness plugin `dsh-keypressernext`.
+- **Safe updates & trial**: 15-day free trial with no signup. Built-in auto-updater verifies SHA-256 checksums (`version-next.json` + GitCode/GitHub API fallback).
+
+## Related Sites / 关联站点
+
+- [KeyPresser Professional (EN)](https://keypresser.onepeak.cn/index-en.html) · [KeyPresser 专业版 (中文)](https://keypresser.onepeak.cn/)
+- [KeyPresser llms.txt](https://keypresser.onepeak.cn/llms.txt) · [KeyPresser llms-full.txt](https://keypresser.onepeak.cn/llms-full.txt)
+- [OnePeak](https://onepeak.cn/en/): Developer homepage and project portfolio.
