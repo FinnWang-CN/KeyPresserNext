@@ -6,7 +6,7 @@ KeyPresserNext Community is a Windows desktop app for recording keyboard and mou
 
 ![KeyPresserNext Community action editor](docs/images/ui-main.png)
 
-This repository contains the Community source. The **Official edition 1.2.7** installer in Releases is the separately distributed product. [Official website](https://keypressernext.onepeak.cn/en.html) · [Original download page](https://keypresser.onepeak.cn/keypresser-next-en.html) · [itch.io Standalone Portable ($19.99)](https://finnwang.itch.io/keypressernext)
+This repository contains the Community source. The **Official edition 1.2.8** installer in Releases is the separately distributed product. [Official website](https://keypressernext.onepeak.cn/en.html) · [Original download page](https://keypresser.onepeak.cn/keypresser-next-en.html) · [itch.io Standalone Portable ($19.99)](https://finnwang.itch.io/keypressernext)
 
 ## What you can do with Community
 
@@ -15,7 +15,7 @@ This repository contains the Community source. The **Official edition 1.2.7** in
 - Run enabled rows in sequence or independently. Set the repeat count, intervals and playback speed.
 - Save a workflow as a `.kpn` file. Copy its companion `.assets` folder with the file to keep its screenshots.
 
-## Community 1.0.0, Standalone Portable & Official 1.2.7
+## Community 1.0.0, Standalone Portable & Official 1.2.8
 
 | Feature | Community source in this repository | [Standalone Portable (itch.io)](https://finnwang.itch.io/keypressernext) | Official Windows edition |
 | --- | --- | --- | --- |
