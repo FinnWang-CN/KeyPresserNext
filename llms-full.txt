@@ -2,14 +2,14 @@
 
 Updated: 2026-12-31
 
-KeyPresserNext (`v1.2.7`) is a desktop automation action editor by FinnSoft / Finn Wang ("Record, edit, and run reliably" / "录得下，改得动，跑得稳"). It supports **Windows 10/11 (64-bit)** and **macOS 12.3+ (Apple Silicon / arm64)** with English and Simplified Chinese interfaces, plus dedicated bilingual offline help guides (`F1`).
+KeyPresserNext (`v1.2.8`) is a desktop automation action editor by FinnSoft / Finn Wang ("Record, edit, and run reliably" / "录得下，改得动，跑得稳"). It supports **Windows 10/11 (64-bit)** and **macOS 12.3+ (Apple Silicon / arm64)** with English and Simplified Chinese interfaces, plus dedicated bilingual offline help guides (`F1`).
 
 ## Official Links
 
 - Chinese site: https://keypressernext.onepeak.cn/
 - English site: https://keypressernext.onepeak.cn/en.html
-- GitHub Releases: https://github.com/FinnWang-CN/KeyPresserNext/releases/tag/KeyPresserNext1.2.7
-- GitCode Releases: https://gitcode.com/FinnWang/Keypressernext/releases/KeyPresserNext1.2.7
+- GitHub Releases: https://github.com/FinnWang-CN/KeyPresserNext/releases/tag/KeyPresserNext1.2.8
+- GitCode Releases: https://gitcode.com/FinnWang/Keypressernext/releases/KeyPresserNext1.2.8
 - Demo video (DeepSeek Harness): https://www.bilibili.com/video/BV1tk8c6tEES/
 - Support email: finnsoft@qq.com (QQ group: 901882848)
 
@@ -45,7 +45,7 @@ KeyPresserNext (`v1.2.7`) is a desktop automation action editor by FinnSoft / Fi
   2. **Screen Recording** (Screen & System Audio Recording): `sck` capture, image match, Apple Vision OCR (requires app relaunch).
   3. **Input Monitoring**: `F8` recording and global hotkey listening.
 - First-launch Gatekeeper fix (ad-hoc signed build): `xattr -cr /Applications/KeyPresserNext.app && open /Applications/KeyPresserNext.app`
-- Auto-update: Checks `https://keypresser.onepeak.cn/version-next.json` (with GitCode/GitHub API fallback), verifies **SHA-256**, mounts `.dmg`, atomically swaps `/Applications/KeyPresserNext.app`, and relaunches when installed in a writable directory.
+- Auto-update: Checks `https://keypresser.onepeak.cn/version-next-{win,mac,android}.json` (with GitCode/GitHub API fallback), verifies **SHA-256**, mounts `.dmg`, atomically swaps `/Applications/KeyPresserNext.app`, and relaunches when installed in a writable directory.
 
 ### Android 8.0+ (v0.2.0 Beta / 内测中, arm64-v8a)
 - Root-free `AccessibilityService` automation engine with floating pill, frosted-dark mini-editor, draggable numbered anchors, full-screen crosshair point picker, and drag-to-crop region selector.
@@ -53,8 +53,8 @@ KeyPresserNext (`v1.2.7`) is a desktop automation action editor by FinnSoft / Fi
 - Vision & OCR: 3-algorithm image matching (Classic / Multiscale / Features) + bundled offline ML Kit Chinese/English OCR (works on pure AOSP with zero GMS).
 - Built-in Streamable HTTP MCP server (`127.0.0.1:19876/mcp`, Bearer auth, `keypressernext_android` tool) supporting `adb forward` or optional LAN mode.
 - Account & membership: Syncs with desktop KeyPresserNext (`https://keypresservip.progdomain.com`) via web login pairing or email/password, 15-day free trial, up to 3 simultaneous devices online.
-- APK download (GitCode China mirror): https://gitcode.com/FinnWang/Keypressernext/releases/download/KeyPresserNext1.2.7/KeyPresserNext-0.2.0-android.apk
-- APK download (GitHub): https://github.com/FinnWang-CN/KeyPresserNext/releases/download/KeyPresserNext1.2.7/KeyPresserNext-0.2.0-android.apk
+- APK download (GitCode China mirror): https://gitcode.com/FinnWang/Keypressernext/releases/download/KeyPresserNext-android-0.3.4/KeyPresserNext-0.3.4-android.apk
+- APK download (GitHub): https://github.com/FinnWang-CN/KeyPresserNext/releases/download/KeyPresserNext-android-0.3.4/KeyPresserNext-0.3.4-android.apk
 
 ## AI Agent Integration (MCP & DeepSeek Harness)
 
@@ -72,9 +72,9 @@ KeyPresserNext exposes a loopback-only (`127.0.0.1`) IPC control channel:
 - In-app setup: **Help → Install DSH plugin and restart** (installs `dsh-keypressernext` into `~/.dsh/profiles/web`).
 - Registers the macOS/Windows offline help guide as skill `keypressernext` and supports `action=docs`.
 
-## Comparison: KeyPresserNext v1.2.7 vs. KeyPresser Professional v6.7.7
+## Comparison: KeyPresserNext v1.2.8 vs. KeyPresser Professional v6.7.7
 
-| Capability | KeyPresser Professional v6.7.7 | KeyPresserNext v1.2.7 |
+| Capability | KeyPresser Professional v6.7.7 | KeyPresserNext v1.2.8 |
 | --- | --- | --- |
 | Platforms | Windows 10/11 + macOS 12.3+ (Apple Silicon) | Windows 10/11 + macOS 12.3+ (Apple Silicon) |
 | Architecture | Eight dedicated module tools | Unified action row editor |
