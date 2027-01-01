@@ -97,7 +97,7 @@
       if (key === 'mac') {
         showcaseTitle.textContent = 'KeyPresserNext 1.2.7 — macOS';
       } else if (key === 'win') {
-        showcaseTitle.textContent = 'KeyPresserNext 1.2.7 — Windows';
+        showcaseTitle.textContent = 'KeyPresserNext 1.2.8 — Windows';
       } else if (key === 'android') {
         showcaseTitle.textContent = isEnglish
           ? 'KeyPresserNext for Android 0.2.0 (Beta)'
