@@ -1,13 +1,13 @@
 # KeyPresserNext
 
-> KeyPresserNext (v1.2.7 desktop / v0.2.0 Android Beta) is a cross-platform automation action editor for Windows 10/11 (64-bit), macOS 12.3+ (Apple Silicon), and Android 8.0+ (root-free Accessibility, currently in Beta / 内测中). It unifies keyboard, mouse, touch, image matching, and offline OCR in one editable list, with floating overlays, dual-mode Android recording, built-in MCP / DeepSeek Harness control, and synced cross-platform membership.
+> KeyPresserNext (v1.2.8 desktop / v0.3.4 Android Beta) is a cross-platform automation action editor for Windows 10/11 (64-bit), macOS 12.3+ (Apple Silicon), and Android 8.0+ (root-free Accessibility, currently in Beta / 内测中). It unifies keyboard, mouse, touch, image matching, and offline OCR in one editable list, with floating overlays, dual-mode Android recording, built-in MCP / DeepSeek Harness control, and synced cross-platform membership.
 
 ## Product & Downloads / 产品与下载
 
-- [KeyPresserNext 中文官网](https://keypressernext.onepeak.cn/): Windows / macOS v1.2.7 与 Android v0.2.0（内测中）下载、功能特性、AI Agent 接入与常见问题。
-- [KeyPresserNext English site](https://keypressernext.onepeak.cn/en.html): Windows / macOS v1.2.7 & Android v0.2.0 (Beta) downloads, features, MCP/DSH setup, and FAQ.
-- [GitHub Releases (EN & SHA-256)](https://github.com/FinnWang-CN/KeyPresserNext/releases/tag/KeyPresserNext1.2.7): Official Windows (`.exe`), macOS Apple Silicon (`.dmg`), and Android (`.apk`) packages.
-- [GitCode Releases (中文主线路)](https://gitcode.com/FinnWang/Keypressernext/releases/KeyPresserNext1.2.7): Fast mirror for China.
+- [KeyPresserNext 中文官网](https://keypressernext.onepeak.cn/): Windows / macOS v1.2.8 与 Android v0.3.4（内测中）下载、功能特性、AI Agent 接入与常见问题。
+- [KeyPresserNext English site](https://keypressernext.onepeak.cn/en.html): Windows / macOS v1.2.8 & Android v0.3.4 (Beta) downloads, features, MCP/DSH setup, and FAQ.
+- [GitHub Releases (EN & SHA-256)](https://github.com/FinnWang-CN/KeyPresserNext/releases/tag/KeyPresserNext1.2.8): Official Windows (`.exe`), macOS Apple Silicon (`.dmg`), and Android (`.apk`) packages.
+- [GitCode Releases (中文主线路)](https://gitcode.com/FinnWang/Keypressernext/releases/KeyPresserNext1.2.8): Fast mirror for China.
 - [Full product reference / 详细说明](https://keypressernext.onepeak.cn/llms-full.txt): Action modes, macOS permissions, OCR, MCP/DSH setup, comparison table, and Q&A.
 
 ## Key Capabilities / 核心能力
