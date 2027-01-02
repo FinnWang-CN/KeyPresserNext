@@ -14,15 +14,20 @@
   --ink: #1d1d1f;
   --ink-2: #515154;
   --ink-3: #6e6e73;
-  --ink-4: #86868b;
+  --ink-4: #636368;
 
   --line: rgba(0, 0, 0, 0.08);
   --line-strong: #d2d2d7;
   --table-head-line: #1d1d1f;
 
-  --blue: #0071e3;
-  --blue-hover: #0077ed;
-  --blue-link: #0066cc;
+  --accent: #007aff;
+  --blue: #0071ec;
+  --blue-hover: #0062ce;
+  --blue-link: #0062ce;
+  --bg-elevated: #f2f2f7;
+  --glass-bg: rgba(255, 255, 255, 0.78);
+  --glass-border: rgba(0, 0, 0, 0.09);
+  --glass-highlight: rgba(255, 255, 255, 0.85);
   --blue-soft: rgba(0, 113, 227, 0.08);
   --eyebrow-warm: #b64400;
 
@@ -94,15 +99,20 @@ html[data-theme="dark"] {
   --ink: #f5f5f7;
   --ink-2: #d2d2d7;
   --ink-3: #a1a1a6;
-  --ink-4: #86868b;
+  --ink-4: #98989f;
 
   --line: rgba(255, 255, 255, 0.10);
   --line-strong: rgba(255, 255, 255, 0.18);
   --table-head-line: rgba(255, 255, 255, 0.42);
 
-  --blue: #0071e3;
-  --blue-hover: #0077ed;
-  --blue-link: #2997ff;
+  --accent: #0a84ff;
+  --blue: #0974df;
+  --blue-hover: #0068d6;
+  --blue-link: #3f9eff;
+  --bg-elevated: #1c1c1e;
+  --glass-bg: rgba(22, 22, 23, 0.78);
+  --glass-border: rgba(255, 255, 255, 0.14);
+  --glass-highlight: rgba(255, 255, 255, 0.12);
   --blue-soft: rgba(41, 151, 255, 0.14);
   --eyebrow-warm: #ff9f0a;
 
@@ -1645,5 +1655,158 @@ footer {
     flex-wrap: wrap;
     justify-content: center;
     border-radius: 16px;
+  }
+}
+
+/* ==========================================================================
+   Apple Design Skill (HIG) Enhancements
+   - Liquid Glass chrome + prefers-reduced-transparency fallback
+   - Unified :focus-visible focus rings (focus-and-selection.md)
+   - 44px minimum hit areas on touch / compact viewports (buttons.md)
+   - Safe-area insets (layout.md) & typographic balance (typography.md)
+   ========================================================================== */
+.site-nav {
+  background: var(--glass-bg);
+  backdrop-filter: saturate(180%) blur(24px);
+  -webkit-backdrop-filter: saturate(180%) blur(24px);
+  border-bottom: 0.5px solid var(--glass-border);
+  box-shadow: inset 0 1px 0 var(--glass-highlight), 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.mobile-drawer {
+  background: var(--glass-bg);
+  backdrop-filter: saturate(180%) blur(24px);
+  -webkit-backdrop-filter: saturate(180%) blur(24px);
+  padding-left: max(16px, env(safe-area-inset-left));
+  padding-right: max(16px, env(safe-area-inset-right));
+  padding-bottom: max(16px, env(safe-area-inset-bottom));
+}
+
+.nav-inner {
+  padding-left: max(24px, env(safe-area-inset-left));
+  padding-right: max(24px, env(safe-area-inset-right));
+}
+
+.site-footer,
+footer.footer {
+  padding-left: max(20px, env(safe-area-inset-left));
+  padding-right: max(20px, env(safe-area-inset-right));
+  padding-bottom: max(32px, env(safe-area-inset-bottom));
+}
+
+/* Unified Apple keyboard focus ring */
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+[role="tab"]:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Typography craft */
+h1,
+h2,
+.hero-title,
+.section-title {
+  text-wrap: balance;
+}
+
+.hero-lead,
+.hero-sub,
+.section-lead,
+.section-sub {
+  text-wrap: pretty;
+}
+
+.hero-eyebrow,
+.dl-meta,
+.price,
+.price-num,
+.stat-num,
+.stat-value,
+.step-num,
+.badge,
+.pill,
+.nav-cta,
+.lang-switch,
+.language-switch {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Apple comfortable hit areas */
+.btn,
+.nav-cta,
+.language-switch,
+.theme-toggle,
+.nav-menu-btn,
+.os-tab,
+.showcase-tab {
+  min-height: 40px;
+}
+
+.faq-list summary {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@media (pointer: coarse), (max-width: 768px) {
+  .btn,
+  .nav-cta,
+  .language-switch,
+  .theme-toggle,
+  .nav-menu-btn,
+  .os-tab,
+  .showcase-tab,
+  .mobile-drawer a,
+  .faq-list summary {
+    min-height: 44px;
+  }
+
+  .theme-toggle,
+  .nav-menu-btn {
+    min-width: 44px;
+  }
+
+  .nav-inner {
+    padding-left: max(16px, env(safe-area-inset-left));
+    padding-right: max(16px, env(safe-area-inset-right));
+  }
+}
+
+/* Reduced transparency fallback (accessibility.md) */
+@media (prefers-reduced-transparency: reduce) {
+  .site-nav,
+  .mobile-drawer {
+    background: var(--bg-elevated) !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    border-bottom-color: var(--line-strong);
+    box-shadow: none;
+  }
+
+  .btn,
+  .os-tabs,
+  .showcase-tabs,
+  .theme-toggle,
+  .language-switch {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+}
+
+/* Extended reduced-motion safety */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }
