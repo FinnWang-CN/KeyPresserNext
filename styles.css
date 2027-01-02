@@ -325,8 +325,8 @@ kbd {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 28px;
-  height: 28px;
+  width: 30px;
+  height: 30px;
   padding: 0;
   border-radius: 50%;
   border: 1px solid var(--line-strong);
@@ -358,7 +358,7 @@ html:not([data-theme="dark"]) .theme-toggle .icon-sun {
 .language-switch {
   display: inline-flex;
   align-items: center;
-  height: 28px;
+  height: 30px;
   padding: 0 11px;
   border-radius: var(--pill);
   font-size: 12px;
@@ -379,7 +379,7 @@ html:not([data-theme="dark"]) .theme-toggle .icon-sun {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  height: 28px;
+  height: 30px;
   padding: 0 13px;
   border-radius: var(--pill);
   font-size: 12px;
@@ -1747,9 +1747,6 @@ h2,
 
 /* Apple comfortable hit areas */
 .btn,
-.nav-cta,
-.language-switch,
-.theme-toggle,
 .nav-menu-btn,
 .os-tab,
 .showcase-tab {
