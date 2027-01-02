@@ -22,6 +22,12 @@
     if (themeMeta) {
       themeMeta.setAttribute('content', mode === 'dark' ? '#000000' : '#ffffff');
     }
+    document.querySelectorAll('img[data-src-light][data-src-dark]').forEach((img) => {
+      const target = mode === 'dark' ? img.dataset.srcDark : img.dataset.srcLight;
+      if (target && img.getAttribute('src') !== target) {
+        img.setAttribute('src', target);
+      }
+    });
     if (themeBtn) {
       themeBtn.setAttribute('aria-pressed', String(mode === 'dark'));
       const label = mode === 'dark'
@@ -95,7 +101,7 @@
     }
     if (showcaseTitle) {
       if (key === 'mac') {
-        showcaseTitle.textContent = 'KeyPresserNext 1.2.7 — macOS';
+        showcaseTitle.textContent = 'KeyPresserNext 1.2.9 — macOS';
       } else if (key === 'win') {
         showcaseTitle.textContent = 'KeyPresserNext 1.2.9 — Windows';
       } else if (key === 'android') {
